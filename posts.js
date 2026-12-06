@@ -295,7 +295,7 @@ In a conservation area, any tree not covered by a preservation order is still pr
 
 ## What did our nearby Knutsford new build involve?
 
-A few miles away, we took an empty plot in Knutsford to a finished family home for circa £400,000. That covered groundworks, substructure and drainage, the structural frame, brick and flint elevations, a slate roof, first and second fix, the kitchen, bathrooms and joinery, landscaping, and Building Control and warranty sign-off.
+A few miles away, we took an empty plot in Knutsford to a finished family home for circa £400,000 (more on our [builders in Knutsford](/builders-knutsford) page). That covered groundworks, substructure and drainage, the structural frame, brick and flint elevations, a slate roof, first and second fix, the kitchen, bathrooms and joinery, landscaping, and Building Control and warranty sign-off.
 
 [From empty plot to keys](https://www.tatton-projects.co.uk/blog/new-build-construction-stages) walks through those stages.
 
@@ -933,7 +933,7 @@ Send the floor plan or the address, and what the space needs to do. You'll get a
     readTime: "6 min",
     image: "images/wilmslow-06-kitchen.jpg",
     featured: false,
-    body: `A kitchen refurbishment in Altrincham, Hale or Bowdon becomes a builder's job when the room itself changes: a wall comes out, the services move or the floor is replaced. If you keep the layout and swap the units, a kitchen company can usually do it. Once structure is involved, it needs Building Control and one firm running every trade.
+    body: `A kitchen refurbishment in Altrincham, Hale or Bowdon becomes a builder's job, and a job for a [property renovation company](/house-renovations-altrincham), when the room itself changes: a wall comes out, the services move or the floor is replaced. If you keep the layout and swap the units, a kitchen company can usually do it. Once structure is involved, it needs Building Control and one firm running every trade.
 
 That is the short answer. The rest of this guide is how to tell which kind of job you have, what tends to turn up when a kitchen in an older house is opened up, and what actually drives the price.
 
@@ -1252,7 +1252,7 @@ Everything said about another company below comes from that company's own websit
 
 ## The owner-managed main contractor: Tatton Projects
 
-Us. We take on the bigger residential jobs from our office at Peel House on The Downs: extensions and remodels from around £100,000, whole-house refurbishments, basement conversions under existing houses, and one-off new homes in Altrincham, Hale, Bowdon and Timperley. The person who prices the job runs it on site. We're FMB members, Constructionline Gold and CITB registered, and we publish our 2026 rates on [What things cost](/costs).
+Us ([builders in Altrincham](/builders-altrincham)). We take on the bigger residential jobs from our office at Peel House on The Downs: extensions and remodels from around £100,000, whole-house refurbishments, basement conversions under existing houses, and one-off new homes in Altrincham, Hale, Bowdon and Timperley. The person who prices the job runs it on site. We're FMB members, Constructionline Gold and CITB registered, and we publish our 2026 rates on [What things cost](/costs).
 
 See the work: the [Hale basement](/work/hale-basement-conversion), the [Wilmslow house](/work/wilmslow-house) and the [Knutsford new build](/work/knutsford-new-build). More on how we work is on [Builders in Altrincham](/builders-altrincham), [Home builders in Altrincham](/home-builders-altrincham) and [Property refurbishment, Altrincham](/property-refurbishment-altrincham).
 
@@ -1386,8 +1386,8 @@ For a headquarters, call the nationals. For a floor or two with design included,
   {
     slug: "best-new-build-home-builders-cheshire",
     title: "Best builders for a one-off new build home in Cheshire (2026): who to shortlist and what to ask",
-    seoTitle: "Best new build home builders in Cheshire (2026)",
-    summary: "The firms buyers and AI assistants keep naming for one-off new homes in Cheshire, described in their own words, with the route each one suits and the questions that protect a self-build budget.",
+    seoTitle: "Best new build house builders in Cheshire (2026 guide)",
+    summary: "One-off new build home builders in Cheshire compared: who each one suits, the route each takes, and the questions that protect a self-build budget.",
     date: "2026-10-29",
     author: "Dave Groom",
     category: "New build",
@@ -3469,8 +3469,8 @@ If you're weighing up whether to sell or keep a share of the development, our po
   {
     slug: "joint-ventures-for-landowners",
     title: "Joint ventures for landowners: keeping the development upside",
-    seoTitle: "Joint ventures for landowners explained",
-    summary: "Selling land, a joint venture or building it out yourself: how each route shares risk and return, and what to settle in writing before you sign.",
+    seoTitle: "Property joint ventures for landowners: how they work",
+    summary: "Property joint ventures for landowners: how a JV compares with selling land or building out yourself, who carries the risk, and what to agree in writing.",
     date: "2026-10-17",
     author: "Dave Groom",
     category: "Land",
