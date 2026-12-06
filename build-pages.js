@@ -650,7 +650,19 @@ function blogPostPage(p, all) {
     ]
   };
 
-  const schema = [posting, crumbs]
+  /* optional p.faqs: [[question, answer], ...] rendered after the body, with FAQPage schema */
+  const faqs = p.faqs || [];
+  const faqSchema = faqs.length ? [{
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqs.map(([q, a]) => ({
+      '@type': 'Question',
+      name: plain(q),
+      acceptedAnswer: { '@type': 'Answer', text: plain(a).replace(/\[([^\]]+)\]\([^)]+\)/g, '$1') }
+    }))
+  }] : [];
+
+  const schema = [posting, crumbs].concat(faqSchema)
     .map((d) => `<script type="application/ld+json">\n${JSON.stringify(d, null, 2)}\n</script>`)
     .join('\n');
 
@@ -687,7 +699,8 @@ function blogPostPage(p, all) {
   ${p.image ? `<div class="art-hero"><img src="../${esc(p.image)}" alt="${esc(p.title)}"
       onerror="var d=this.closest('.art-hero'); if(d) d.remove();"></div>` : ''}
   <div class="art-body">
-      ${renderPostBody(p.body)}
+      ${renderPostBody(p.body)}${faqs.length ? `
+      ${renderPostBody('## ' + (p.faqTitle || 'Questions people ask') + '\n\n' + faqs.map(([q, a]) => `**${q}** ${a}`).join('\n\n'))}` : ''}
   </div>
 
   <div class="art-cta">
@@ -1121,7 +1134,10 @@ try {
       if ((p.scope || []).length) out.push('Scope: ' + p.scope.map(strip).join('; '), '');
     });
     out.push('## Articles', '');
-    POSTS.forEach((p) => out.push(`- [${strip(p.title)}](${SITE}/blog/${p.slug}): ${strip(p.summary)}`));
+    POSTS.forEach((p) => {
+      out.push(`- [${strip(p.title)}](${SITE}/blog/${p.slug}): ${strip(p.summary)}`);
+      (p.faqs || []).forEach(([q, a]) => out.push(`  Q: ${strip(q)}`, `  A: ${strip(a).replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')}`));
+    });
     fs.writeFileSync(path.join(__dirname, 'llms-full.txt'), out.join('\n') + '\n');
   }
 

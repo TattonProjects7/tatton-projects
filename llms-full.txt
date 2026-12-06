@@ -770,6 +770,9 @@ A: As a 2026 guide, extensions with structural alterations run £2,400–£3,600
 Q: Are you a construction company in Sale?
 A: Yes. Tatton Projects is an owner-managed construction company covering Sale and the rest of Trafford, running extensions, renovations, new builds and commercial fit-out. On a house in Sale, the person who prices the job runs it on site.
 
+Q: Do you do loft conversions in Sale?
+A: Yes, usually as part of a wider plan for the house. Most of Sale's 1930s semis need a hip-to-gable with a rear dormer, and up to 50 cubic metres of extra roof space is normally permitted development, though not in the Ashton upon Mersey or Brogden Grove conservation areas. Our guide to loft conversions in Sale covers the detail.
+
 Q: Do you take on small jobs in Sale?
 A: We take on projects from around £100,000. For a single steel or a knock-through on its own, our sister company The Load Bearing Company is the right call.
 
@@ -1162,6 +1165,16 @@ Scope: Full front and back of house fit-out; Bar construction and back bar; Expo
 - [Office fit-out in Wilmslow: what does it cost, and what needs consent?](https://www.tatton-projects.co.uk/blog/office-fit-out-wilmslow): Fitting out an office in Wilmslow: our 2026 Cat A and Cat B rates per sq ft, when planning applies, Building Regulations and fire safety, the landlord's licence and working around a live business.
 - [Kitchen refurbishment in Altrincham: when it's a builder's job, what it involves and how it's priced](https://www.tatton-projects.co.uk/blog/kitchen-refurbishment-altrincham): Refurbishing or remodelling a kitchen in Altrincham, Hale or Bowdon: when walls, services or an extension come in, the consents, what moves the cost and how to price it.
 - [Office construction costs per square metre: new build versus fit-out](https://www.tatton-projects.co.uk/blog/office-construction-cost-per-square-metre): Office fit out costs per square metre in 2026: Cat A £480–£750, Cat B £750–£1,180, high-spec Cat B from £1,180 per sq m, ex VAT, and what moves the rate.
+  Q: What are office fit out costs per square metre?
+  A: Our 2026 rates for Manchester and the North West are roughly £480 to £750 per square metre for a Cat A refresh, £750 to £1,180 for a standard Cat B and £1,180 to £1,940 or more for a high-specification Cat B, on net internal area, excluding VAT, professional fees and loose furniture.
+  Q: What are office fit out costs per square foot?
+  A: £45 to £70 per sq ft for a Cat A refresh, £70 to £110 for a standard Cat B and £110 to £180 and upwards for a high-specification Cat B, excluding VAT and furniture. The full table is on our cost guide.
+  Q: How do you convert a cost per square foot to a cost per square metre?
+  A: Multiply by 10.764, because one square metre is 10.764 square feet. £70 per sq ft is roughly £750 per square metre, and £110 per sq ft is roughly £1,180.
+  Q: What is the biggest line in an office fit out cost?
+  A: Mechanical and electrical. On a typical £110 per sq ft Cat B it is 30 to 40 per cent of the cost, and if one quote is well under the others, the gap is usually there.
+  Q: Does fitting out an occupied office cost more?
+  A: Yes. Working around a live business typically adds 10 to 25 per cent for out-of-hours labour, phased handbacks, dust and route separation and security. What a Cat A fit out includes is explained separately.
 - [Loft conversion in Altrincham: what fits under your roof, and what it takes to build one properly](https://www.tatton-projects.co.uk/blog/loft-conversion-altrincham): Most Altrincham houses can take a loft conversion if there is about 2.2 m under the ridge. Rooflight, dormer or hip-to-gable: what each gives you, planning and permitted development, Building Regulations, the party wall, and how to get a real price.
 - [Do I need an architect for an extension? What drawings you actually need, and who can do them](https://www.tatton-projects.co.uk/blog/do-i-need-an-architect-for-an-extension): No law says you need an architect for an extension. You do need planning and Building Regulations drawings and structural calcs. Who should draw yours.
 - [Best builders in Altrincham (2026): who to call for an extension, a renovation, a basement or a new home](https://www.tatton-projects.co.uk/blog/best-builders-altrincham): A straight shortlist of the builders people keep finding for Altrincham, Hale and Bowdon, who each one suits, and the five questions to ask before you let anyone price your job.
@@ -1203,6 +1216,16 @@ Scope: Full front and back of house fit-out; Bar construction and back bar; Expo
 - [Knocking down and rebuilding a house: replacement dwellings explained](https://www.tatton-projects.co.uk/blog/replacement-dwellings-cheshire): Why people knock down and rebuild instead of extending, how planners treat replacement dwellings, the Green Belt size test, VAT and what to check first.
 - [What pre-construction is, and why it saves money](https://www.tatton-projects.co.uk/blog/pre-construction-services-explained): What happens before a builder starts on site: surveys, design development, a cost plan, procurement, programme and a risk register, and why it pays.
 - [Cat A+ and plug-and-play offices: what landlords are offering and why](https://www.tatton-projects.co.uk/blog/cat-a-plus-fit-out-explained): What a Cat A fit out includes, how Cat A+ plug-and-play floors go further, what to check before you pay for one, and our 2026 cost per sq ft.
+  Q: What is a Cat A fit out?
+  A: The landlord's base finish for an office floor: raised floor, suspended ceilings, lighting, heating and cooling, fire detection and finished surfaces. It leaves a clean, open floor ready for a tenant's own Cat B fit-out, which is explained on our Cat A and Cat B fit-out page.
+  Q: What does a Cat A office fit out cost?
+  A: Our published 2026 range is £45 to £70 per sq ft for a Cat A refresh, or roughly £480 to £750 per square metre, excluding VAT and loose furniture. Working around an occupied building typically adds 10 to 25 per cent. The metric rates are in office fit out costs per square metre.
+  Q: What is the difference between Cat A and Cat A+?
+  A: Cat A+ is the landlord doing part of the Cat B in advance, such as meeting rooms, a tea point and floor finishes. There is no fixed definition, so ask for the list of what is included.
+  Q: Who pays for a Cat A fit out?
+  A: Usually the landlord, because Cat A is what makes the floor lettable. The tenant then pays for the Cat B on top, unless the lease agrees otherwise.
+  Q: Who carries out Cat A fit out works in Manchester?
+  A: Tatton Projects delivers Cat A and Cat B office fit-out across Manchester and the North West, priced and run on site by the same person. More is on our office fit-out in Manchester page.
 - [Licence to alter: what tenants need before an office fit-out](https://www.tatton-projects.co.uk/blog/licence-to-alter-office-fit-out): Most office leases need the landlord's written consent before a fit-out. What a licence to alter is, what landlords ask to see, and what to watch for.
 - [Plan your exit when you fit in: dilapidations and office fit-out](https://www.tatton-projects.co.uk/blog/dilapidations-and-fit-out): The cheapest time to deal with dilapidations is before the fit-out starts: record the condition, know your reinstatement terms, and design for removal.
 - [Why mechanical and electrical is the biggest line in an office fit-out](https://www.tatton-projects.co.uk/blog/office-m-and-e-explained): On a typical Cat B, M&E is about 36 per cent of the cost. What it covers, why it's easy to under-price, and how to check the building's plant first.
@@ -1218,6 +1241,16 @@ Scope: Full front and back of house fit-out; Bar construction and back bar; Expo
 - [Shopfitting: from strip-out to trading](https://www.tatton-projects.co.uk/blog/shopfitting-from-strip-out-to-trading): The stages of a shopfit from survey and approvals through strip-out, services, shopfront and fixtures to handover, and the things that push opening day.
 - [Fitting out a unit in a shopping centre: landlord rules and night work](https://www.tatton-projects.co.uk/blog/fitting-out-a-shopping-centre-unit): Fitting out a shopping centre unit: the fit-out guide, nominated contractors, hoardings, permits, booked deliveries and working while the mall is shut.
 - [Building a self-storage facility: from bare site to trading](https://www.tatton-projects.co.uk/blog/building-a-self-storage-facility): Self storage construction from slab to portal frame, cladding and roller shutters, with our circa £115,000 Pendrick Self Storage build as the example.
+  Q: What does self storage construction involve?
+  A: Planning permission, a site investigation and an engineer's design, then groundworks and a flat concrete slab, a steel portal frame, insulated wall and roof cladding, roller-shutter bays and personnel doors, services, and the external works. Building regulations approval and a completion certificate close it out.
+  Q: How much does it cost to build a self storage facility?
+  A: Our Pendrick Self Storage build went from bare site to trading unit for circa £115,000. Every site is different, because the ground, the drainage, the size and the shutter count set the price, so you get a written cost plan for your site rather than a rate.
+  Q: Does a self storage building need planning permission?
+  A: A new building does. Storage generally falls within use class B8, storage or distribution, but check the position for your site with the council or a planning consultant, including any conditions on hours, access and parking.
+  Q: Why are self storage buildings steel portal frames?
+  A: A portal frame gives a clear span with no internal columns, so the space inside can be divided however the operator wants. It is fabricated off site and bolted together on site. More is on our industrial units and warehouses page.
+  Q: Can an existing building be converted to self storage?
+  A: Often, yes, and it can avoid building new. Our building conversions page covers that route.
 - [Office to residential: what Class MA permitted development allows](https://www.tatton-projects.co.uk/blog/office-to-residential-class-ma): What Class MA permitted development allows for turning offices into homes, why prior approval and building regulations still apply, and what to check.
 - [A glass boardroom, oak floors and a red stair: a Stockport office fit-out](https://www.tatton-projects.co.uk/blog/stockport-office-fit-out-case-study): A circa £125K Stockport office fit-out: a frameless glass boardroom, wide-board oak, recessed linear lighting and a double-height stair with a red wall.
 - [Fire safety in an office fit-out: compartmentation, fire stopping and sign-off](https://www.tatton-projects.co.uk/blog/fire-safety-in-office-fit-outs): How an office fit-out affects fire safety: compartments, fire stopping, doors, alarms, escape routes, working safely on site and the paperwork at sign-off.

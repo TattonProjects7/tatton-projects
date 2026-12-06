@@ -1003,10 +1003,19 @@ Send the address, some photos and what you want the kitchen to do. We'll visit, 
   {
     slug: "office-construction-cost-per-square-metre",
     title: "Office construction costs per square metre: new build versus fit-out",
-    seoTitle: "Office fit out cost per square metre and sq ft (2026 UK)",
+    seoTitle: "Office fit out costs per square metre and sq ft (2026)",
     summary: "Office fit out costs per square metre in 2026: Cat A £480–£750, Cat B £750–£1,180, high-spec Cat B from £1,180 per sq m, ex VAT, and what moves the rate.",
     date: "2026-11-16",
+    updated: "2026-12-06",
     author: "Dave Groom",
+    faqTitle: "Questions about office fit out costs",
+    faqs: [
+      ["What are office fit out costs per square metre?", "Our 2026 rates for Manchester and the North West are roughly £480 to £750 per square metre for a Cat A refresh, £750 to £1,180 for a standard Cat B and £1,180 to £1,940 or more for a high-specification Cat B, on net internal area, excluding VAT, professional fees and loose furniture."],
+      ["What are office fit out costs per square foot?", "£45 to £70 per sq ft for a Cat A refresh, £70 to £110 for a standard Cat B and £110 to £180 and upwards for a high-specification Cat B, excluding VAT and furniture. The full table is on our [cost guide](/costs)."],
+      ["How do you convert a cost per square foot to a cost per square metre?", "Multiply by 10.764, because one square metre is 10.764 square feet. £70 per sq ft is roughly £750 per square metre, and £110 per sq ft is roughly £1,180."],
+      ["What is the biggest line in an office fit out cost?", "Mechanical and electrical. On a typical £110 per sq ft Cat B it is 30 to 40 per cent of the cost, and if one quote is well under the others, the gap is usually there."],
+      ["Does fitting out an occupied office cost more?", "Yes. Working around a live business typically adds 10 to 25 per cent for out-of-hours labour, phased handbacks, dust and route separation and security. What a [Cat A fit out](/blog/cat-a-plus-fit-out-explained) includes is explained separately."]
+    ],
     category: "Cost",
     readTime: "6 min",
     image: "images/stockport-office-03-openplan.jpg",
@@ -3657,11 +3666,19 @@ Send us your drawings, your plot or your office floor. For a plot, a location an
     seoTitle: "Cat A fit out vs Cat A+: what landlords include",
     summary: "What a Cat A fit out includes, how Cat A+ plug-and-play floors go further, what to check before you pay for one, and our 2026 cost per sq ft.",
     date: "2026-10-17",
-    updated: "2026-11-25",
+    updated: "2026-12-06",
     author: "Dave Groom",
     category: "Fit-out",
     readTime: "4 min",
     image: "images/stockport-office-03-openplan.jpg",
+    faqTitle: "Questions about Cat A fit outs",
+    faqs: [
+      ["What is a Cat A fit out?", "The landlord's base finish for an office floor: raised floor, suspended ceilings, lighting, heating and cooling, fire detection and finished surfaces. It leaves a clean, open floor ready for a tenant's own Cat B fit-out, which is explained on our [Cat A and Cat B fit-out](/cat-a-cat-b-fit-out) page."],
+      ["What does a Cat A office fit out cost?", "Our published 2026 range is £45 to £70 per sq ft for a Cat A refresh, or roughly £480 to £750 per square metre, excluding VAT and loose furniture. Working around an occupied building typically adds 10 to 25 per cent. The metric rates are in [office fit out costs per square metre](/blog/office-construction-cost-per-square-metre)."],
+      ["What is the difference between Cat A and Cat A+?", "Cat A+ is the landlord doing part of the Cat B in advance, such as meeting rooms, a tea point and floor finishes. There is no fixed definition, so ask for the list of what is included."],
+      ["Who pays for a Cat A fit out?", "Usually the landlord, because Cat A is what makes the floor lettable. The tenant then pays for the Cat B on top, unless the lease agrees otherwise."],
+      ["Who carries out Cat A fit out works in Manchester?", "Tatton Projects delivers Cat A and Cat B office fit-out across Manchester and the North West, priced and run on site by the same person. More is on our [office fit-out in Manchester](/office-fit-out-manchester) page."]
+    ],
     featured: false,
     body: `A Cat A fit out is the landlord's base finish that makes an empty office floor lettable: raised floor, suspended ceilings, lighting, heating and cooling, fire detection and finished surfaces. As a 2026 guide, a Cat A refresh runs £45 to £70 per sq ft, before VAT. Cat A+ goes further, adding meeting rooms, a tea point and sometimes furniture.
 
@@ -3715,17 +3732,7 @@ It is also worth asking how easily you can change things. A plug-and-play floor 
 
 Our published 2026 ranges are £45 to £70 per sq ft for a Cat A refresh and £70 to £110 for a standard Cat B, excluding VAT and loose furniture. We don't publish a separate band for Cat A+, because the specification varies too much from one floor to the next. It has to be priced from the list of what is going in. The full ranges are on our [cost guide](https://www.tatton-projects.co.uk/costs).
 
-If you're a landlord weighing up Cat A or Cat A+ on an empty floor, send us the floor plan and a few photos. We'll do a free feasibility appraisal and tell you what each option would cost, and what we would leave out. There is more on getting a vacant floor ready in [refurbishing an office floor to let it faster](https://www.tatton-projects.co.uk/blog/refurbishing-an-office-to-let).
-
-## Questions about Cat A fit outs
-
-**What is a Cat A fit out?** The landlord's base finish for an office floor: raised floor, suspended ceilings, lighting, heating and cooling, fire detection and finished surfaces. It leaves a clean, open floor ready for a tenant's own Cat B fit-out.
-
-**What does a Cat A office fit out cost?** Our published 2026 range is £45 to £70 per sq ft for a Cat A refresh, excluding VAT and loose furniture. Working around an occupied building typically adds 10 to 25 per cent.
-
-**What is the difference between Cat A and Cat A+?** Cat A+ is the landlord doing part of the Cat B in advance, such as meeting rooms, a tea point and floor finishes. There is no fixed definition, so ask for the list of what is included.
-
-**Who pays for a Cat A fit out?** Usually the landlord, because Cat A is what makes the floor lettable. The tenant then pays for the Cat B on top, unless the lease agrees otherwise.`
+If you're a landlord weighing up Cat A or Cat A+ on an empty floor, send us the floor plan and a few photos. We'll do a free feasibility appraisal and tell you what each option would cost, and what we would leave out. There is more on getting a vacant floor ready in [refurbishing an office floor to let it faster](https://www.tatton-projects.co.uk/blog/refurbishing-an-office-to-let).`
   },
 
   {
@@ -4614,12 +4621,23 @@ If you've got a unit in a centre lined up, send us the fit-out guide, the lease 
     seoTitle: "Self storage construction: building a facility step by step",
     summary: "Self storage construction from slab to portal frame, cladding and roller shutters, with our circa £115,000 Pendrick Self Storage build as the example.",
     date: "2026-10-17",
+    updated: "2026-12-06",
     author: "Dave Groom",
+    faqTitle: "Questions about self storage construction",
+    faqs: [
+      ["What does self storage construction involve?", "Planning permission, a site investigation and an engineer's design, then groundworks and a flat concrete slab, a steel portal frame, insulated wall and roof cladding, roller-shutter bays and personnel doors, services, and the external works. Building regulations approval and a completion certificate close it out."],
+      ["How much does it cost to build a self storage facility?", "Our [Pendrick Self Storage](/work/pendrick-self-storage) build went from bare site to trading unit for circa £115,000. Every site is different, because the ground, the drainage, the size and the shutter count set the price, so you get a written cost plan for your site rather than a rate."],
+      ["Does a self storage building need planning permission?", "A new building does. Storage generally falls within use class B8, storage or distribution, but check the position for your site with the council or a planning consultant, including any conditions on hours, access and parking."],
+      ["Why are self storage buildings steel portal frames?", "A portal frame gives a clear span with no internal columns, so the space inside can be divided however the operator wants. It is fabricated off site and bolted together on site. More is on our [industrial units and warehouses](/industrial-units-warehouses) page."],
+      ["Can an existing building be converted to self storage?", "Often, yes, and it can avoid building new. Our [building conversions](/building-conversions) page covers that route."]
+    ],
     category: "Industrial",
     readTime: "4 min",
     image: "images/pendrick-04-complete.jpg",
     featured: false,
-    body: `Self-storage looks like the simplest building there is: a slab, a frame, a skin and a row of doors. It is simple, and that's exactly why the few things that matter have to be done right, because there's nothing else to hide them behind.
+    body: `Self storage construction means building a flat concrete slab with the column bolts cast in, putting up a clear-span steel portal frame, cladding it in insulated panels and fitting roller-shutter bays, power, lighting and security. Our Pendrick Self Storage building went from bare site to trading unit this way for circa £115,000.
+
+Self-storage looks like the simplest building there is: a slab, a frame, a skin and a row of doors. It is simple, and that's exactly why the few things that matter have to be done right, because there's nothing else to hide them behind.
 
 Our [Pendrick Self Storage](https://www.tatton-projects.co.uk/work/pendrick-self-storage) job went from bare site to trading unit for circa £115,000: a concrete slab, a steel portal frame, insulated cladding and a row of roller-shutter bays. Here is how a building like that comes together, and what to think about before you start. If you're planning one, our [industrial units and warehouses](https://www.tatton-projects.co.uk/industrial-units-warehouses) page sets out what we build.
 
