@@ -1330,8 +1330,8 @@ For a straightforward single-storey extension, any of the specialists above is w
   {
     slug: "best-office-fit-out-contractors-manchester",
     title: "Best office fit-out contractors in Manchester (2026): nationals, regionals and the owner-managed option",
-    seoTitle: "Office fit out companies in Manchester: 2026 shortlist",
-    summary: "Office fit out companies in Manchester compared by project size, what each suits, and five questions to ask before you get a price. Our 2026 shortlist.",
+    seoTitle: "Office fit out Manchester: 2026 contractor shortlist",
+    summary: "Office fit out in Manchester: contractors compared by project size, 2026 Cat A from £45/sq ft and Cat B from £70, and five questions to ask first.",
     date: "2026-10-29",
     author: "Dave Groom",
     category: "Fit-out",
