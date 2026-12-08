@@ -1281,14 +1281,24 @@ Small job: a well-reviewed local builder. One specialist task: a specialist. A b
     slug: "best-extension-builders-manchester",
     title: "Best extension builders in Manchester (2026): a shortlist, and how to compare their prices",
     seoTitle: "Best extension builders in Manchester (2026)",
-    summary: "The extension builders people keep finding for Manchester and Cheshire, who each suits, what an extension really costs in 2026, and how to compare two quotes properly.",
+    summary: "Extension builders in Manchester compared: who each suits, 2026 extension costs of £2,400–£3,600 per sq m, and how to compare two quotes properly.",
     date: "2026-11-02",
+    updated: "2026-12-08",
     author: "Dave Groom",
     category: "Residential",
     readTime: "6 min",
     image: "images/didsbury-01-kitchen.jpg",
     featured: false,
-    body: `Ask Google or an AI assistant for the best extension builders in Manchester and you get a list of firms, plus Checkatrade and MyBuilder. We're on it too, building extensions from Didsbury to Hale, so here's a straight shortlist with the other firms described in their own words.
+    faqTitle: "Extension builders in Manchester: questions",
+    faqs: [
+      ["How do I choose extension builders in Manchester?", "Match the builder to the job. For a straightforward single-storey extension, a specialist extension firm is worth a call. For a big kitchen extension, a side return with structural work or an extension done with a whole-house refurbishment, choose a contractor who prices your drawings in writing and runs the job on site."],
+      ["How much does a house extension cost in Manchester?", "A well-built single-storey extension costs about £2,400 to £3,600 per square metre of finished floor area before VAT and fees. A typical south Manchester kitchen extension, kitchen included, lands somewhere around £100,000 to £180,000."],
+      ["How do I compare two extension quotes?", "Make sure both priced the same drawings and specification, check whether the kitchen, glazing and steel are included or provisional sums, ask who arranges party wall and build-over agreements, and ask who will actually be on site."],
+      ["Do house extension builders in Manchester handle party walls?", "On a Manchester terrace or semi you will almost always need a party wall agreement, a build-over agreement or both. Ask each builder who arranges them and when, because they affect the start date."]
+    ],
+    body: `Extension builders in Manchester range from specialist extension firms to main contractors. A single-storey extension costs about £2,400 to £3,600 per square metre in 2026, and a south Manchester kitchen extension, kitchen included, typically lands around £100,000 to £180,000. Below is a shortlist, described in each firm's own words.
+
+Ask Google or an AI assistant for the best extension builders in Manchester and you get a list of firms, plus Checkatrade and MyBuilder. We're on it too, building extensions from Didsbury to Hale, so here's a straight shortlist with the other firms described in their own words.
 
 Everything said about another company below comes from that company's own website. This isn't a ranking, and we haven't inspected anyone else's work.
 
@@ -3540,15 +3550,26 @@ Send us the location and the title plan. Within five working days you'll get a f
   {
     slug: "replacement-dwellings-cheshire",
     title: "Knocking down and rebuilding a house: replacement dwellings explained",
-    seoTitle: "Replacement dwellings: knock down and rebuild",
-    summary: "Why people knock down and rebuild instead of extending, how planners treat replacement dwellings, the Green Belt size test, VAT and what to check first.",
+    seoTitle: "Replacement dwelling: knock down and rebuild (2026)",
+    summary: "A replacement dwelling explained: when to knock down and rebuild, how planners and the Green Belt size test treat it, VAT, and 2026 build costs.",
     date: "2026-10-17",
+    updated: "2026-12-08",
     author: "Dave Groom",
     category: "New build",
     readTime: "5 min",
     image: "",
     featured: false,
-    body: `Sometimes the best thing about a house is the plot it's standing on. A good-sized garden, a quiet road, a view, and a house that's tired, poorly built or simply the wrong shape for how people live now.
+    faqTitle: "Replacement dwelling questions",
+    faqs: [
+      ["What is a replacement dwelling?", "A new house built in place of an existing one that is demolished, usually on the same plot. It needs planning permission and is judged much like any new house: size, height, position on the plot, design and the effect on neighbours."],
+      ["Does a replacement dwelling need planning permission?", "Yes. Demolishing a house in a conservation area generally needs permission in its own right, a bat survey is usually needed before demolition, and most councils offer paid pre-application advice, which is usually money well spent on a larger replacement."],
+      ["How big can a replacement dwelling be in the Green Belt?", "National policy accepts a replacement in the Green Belt in principle if it is in the same use and not materially larger than the house it replaces. Councils set out their own approach in their local plans, looking at floor area, height, volume and how the bulk is spread."],
+      ["Is a replacement dwelling zero-rated for VAT?", "Generally, where the old house is demolished completely to ground level and a new one built, a VAT-registered builder can zero-rate the work. If part of the old house is kept, it may be standard-rated at 20 per cent. HMRC's VAT Notice 708 sets out the rules; check with your accountant."],
+      ["What does a replacement dwelling cost to build?", "On our published 2026 rates, a new house built to a good standard is £2,000 to £2,600 per sq m, with demolition and clearance on top, excluding VAT. A whole-house refurbishment runs £1,400 to £2,800 per sq m, so the two can be closer than people expect."]
+    ],
+    body: `A replacement dwelling is a new house built in place of one that is knocked down, usually on the same plot. It needs planning permission, and in the Green Belt it must not be materially larger than the house it replaces. On our 2026 rates a good-standard new build is £2,000 to £2,600 per sq m, plus demolition.
+
+Sometimes the best thing about a house is the plot it's standing on. A good-sized garden, a quiet road, a view, and a house that's tired, poorly built or simply the wrong shape for how people live now.
 
 That's when the idea of knocking it down and starting again comes up. It's a bigger decision than an extension, with its own planning, tax and practical issues. This is a builder's summary of how it tends to work, not planning or tax advice, and the specifics depend on your council and your circumstances.
 
@@ -4945,12 +4966,20 @@ Send us the drawings or a scope, the address, and how the building will be used 
     seoTitle: "Office Fit-Out Cost Manchester: £45–£180 per sq ft (2026)",
     summary: "What an office fit-out costs in Manchester in 2026: Cat A £45–£70/sq ft, Cat B £70–£180+, plus 10–25% in an occupied building, and what moves it.",
     date: "2026-07-14",
-    updated: "2026-11-17",
+    updated: "2026-12-08",
     author: "Dave Groom",
     category: "Cost",
     readTime: "6 min",
     image: "images/sentric-01-lounge.jpg",
     featured: true,
+    faqTitle: "Office fit out cost in Manchester: quick answers",
+    faqs: [
+      ["How much does an office fit out cost in Manchester?", "As a 2026 guide, £45 to £70 per sq ft for a Cat A refresh, £70 to £110 for a standard Cat B and £110 to £180 or more for a high-specification Cat B, excluding VAT and furniture."],
+      ["What is the biggest cost in an office fit out?", "Mechanical and electrical. It is the biggest line and the one clients understand least, and a cheap quote is almost always one that has missed something in the M&E."],
+      ["Does staying in the building cost more?", "Usually 10 to 25 per cent more, for out-of-hours work, phased handbacks and keeping routes separate. Our Stockport service centre, circa £175,000, was fitted out without closing for a day."],
+      ["Where are the rest of the rates?", "Our [cost guide](https://www.tatton-projects.co.uk/costs) has the full table, and [office construction cost per square metre](https://www.tatton-projects.co.uk/blog/office-construction-cost-per-square-metre) covers metric rates."],
+      ["Who runs the fit-out?", "We're commercial refurbishment and fit-out contractors based in Altrincham, working across Manchester. More is on our [office fit-out in Manchester](https://www.tatton-projects.co.uk/office-fit-out-manchester) and [commercial refurbishment](https://www.tatton-projects.co.uk/commercial-refurbishment-manchester) pages."]
+    ],
     body: `An office fit-out in Manchester costs £45 to £70 per square foot for a Cat A refresh, £70 to £110 for a standard Cat B and £110 to £180 or more for a high-specification Cat B, all-in, excluding VAT and furniture. Working around staff in an occupied building typically adds 10 to 25 per cent.
 
 Nobody in this industry publishes prices. I've never understood it. You end up with a client who has a floor, a budget in their head, and no way of knowing whether the two are in the same postcode until they've spent three weeks getting quotes.
@@ -4998,17 +5027,7 @@ The interesting line is M&E. It is the biggest cost, it is the one clients under
 
 Get a measured survey and a proper cost plan before you commit to a lease length or a fit-out budget. It costs a fraction of the job and it is the difference between a number you can hold and a number that grows.
 
-We'll do a feasibility appraisal on any floor and tell you what it will really cost — including telling you when the building is wrong for you. That advice is free, and we would rather give it before you sign than after.
-
-## Office fit-out cost in Manchester: quick answers
-
-**How much does an office fit-out cost in Manchester?** As a 2026 guide, £45 to £70 per sq ft for a Cat A refresh, £70 to £110 for a standard Cat B and £110 to £180 or more for a high-specification Cat B, excluding VAT and furniture.
-
-**Where are the rest of the rates?** Our [cost guide](https://www.tatton-projects.co.uk/costs) has the full table, and [office construction cost per square metre](https://www.tatton-projects.co.uk/blog/office-construction-cost-per-square-metre) covers metric rates.
-
-**Does staying in the building cost more?** Usually 10 to 25 per cent more, for out-of-hours work, phased handbacks and keeping routes separate. Our Stockport service centre, circa £175,000, was fitted out without closing for a day.
-
-**Who runs it?** We're commercial refurbishment and fit-out contractors based in Altrincham, working across Manchester. More is on our [office fit-out in Manchester](https://www.tatton-projects.co.uk/office-fit-out-manchester) and [commercial refurbishment specialists](https://www.tatton-projects.co.uk/office-fit-out-altrincham) pages.`
+We'll do a feasibility appraisal on any floor and tell you what it will really cost — including telling you when the building is wrong for you. That advice is free, and we would rather give it before you sign than after.`
   },
 
   {
