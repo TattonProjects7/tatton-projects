@@ -17,6 +17,7 @@ const SERVICES = [
 
   {
     id: "office-fit-out-manchester",
+    partner: { name: "Tatton Interiors", href: "https://www.tattoninteriors.co.uk/", text: "A Tatton Projects company, also run from Peel House in Altrincham, pricing drylining, partitions, ceilings, joinery and internal glazing packages for main contractors and fit-out firms, supply and fit or labour only." },
     areaServed: [{ "@type": "Country", "name": "United Kingdom" }],
     name: "Office Fit-Out Manchester",
     short: "Office fit-out",
@@ -801,6 +802,7 @@ const SERVICES = [
   },
   {
     id: "office-fit-out-altrincham",
+    partner: { name: "Tatton Interiors", href: "https://www.tattoninteriors.co.uk/", text: "A Tatton Projects company, also run from Peel House in Altrincham, pricing drylining, partitions, ceilings, joinery and internal glazing packages for main contractors and fit-out firms, supply and fit or labour only." },
     name: "Office Fit-Out Altrincham",
     short: "Office fit-out · Altrincham",
     sector: "Commercial",
