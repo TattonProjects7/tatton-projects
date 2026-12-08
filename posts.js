@@ -1161,11 +1161,21 @@ If the loft is part of a bigger plan for the house, [house renovations in Altrin
     seoTitle: "Do I need an architect for an extension? (UK, 2026)",
     summary: "No law says you need an architect for an extension. You do need planning and Building Regulations drawings and structural calcs. Who should draw yours.",
     date: "2026-11-03",
+    updated: "2026-12-08",
     author: "Dave Groom",
     category: "Advice",
     readTime: "5 min",
     image: "images/didsbury-08-rear-complete.jpg",
     featured: false,
+    faqTitle: "Common questions about architects and extensions",
+    faqs: [
+      ["Do I need an architect for an extension?", "No. Nothing in law says a house extension has to be designed by an architect. You need drawings good enough for planning if the extension needs permission, Building Regulations drawings, and a structural engineer's calculations for any beams. An architect, an architectural technologist or a design-and-build route can produce them."],
+      ["Do I need an architect for a single storey extension?", "Usually not. A single-storey rear extension within permitted development, with a flat roof and a clear layout, rarely needs the full architect service. Good Building Regulations drawings, proper structural calculations and a builder who reads them carefully will usually get you there."],
+      ["Do I need an architect if my extension is permitted development?", "No. You still need Building Regulations approval and, for any steel, structural calculations. Many people also get a Lawful Development Certificate from the council so there's proof it was permitted."],
+      ["When is an architect worth it for an extension?", "When the house is listed or in a conservation area, the extension changes how the whole ground floor works, there is a lot of structural glazing or an unusual roof, you are remodelling the whole house, or the site is tight, sloping or close to neighbours."],
+      ["Can a builder draw the plans?", "Some builders offer design and build. Ask who actually does the design and the structural calculations, and get that in writing."],
+      ["Is the architect's fee part of the build cost?", "No. Professional fees are separate from the build cost, along with VAT, Building Control and any party wall costs."]
+    ],
     body: `No. Nothing in law says a house extension has to be designed by an architect. What you do need is drawings good enough for planning, if the extension needs permission, and for Building Regulations, plus a structural engineer's calculations for any beams. An architect, an architectural technologist or a design-and-build route can produce them.
 
 The question that matters is which of those suits your house, and that comes down to how complicated the job is.
@@ -1209,17 +1219,6 @@ If you already have an architect and structural information, we can review the p
 
 [image:didsbury-07-rear-extension.jpg]
 [caption:Didsbury, Manchester: the rear extension from the garden, full-width glazing tied into the original brick]
-
-## Common questions
-
-**Do I need an architect if my extension is permitted development?**
-No. You still need Building Regulations approval and, for any steel, structural calculations. Many people also get a Lawful Development Certificate from the council so there's proof it was permitted.
-
-**Can a builder draw the plans?**
-Some builders offer design and build. Ask who actually does the design and the structural calculations, and get that in writing.
-
-**Is the architect's fee part of the build cost?**
-No. Professional fees are separate from the build cost, along with VAT, Building Control and any party wall costs.
 
 Send us the drawings, or just the house and what you want from it. You'll get a straight answer from the person who would run the job. More on how we work is on our [extension builders in Altrincham](https://www.tatton-projects.co.uk/extension-builders-altrincham) page.`
   },
@@ -4446,14 +4445,24 @@ Send us the room schedule, plans if you have them, what you want done to each ty
     seoTitle: "Restaurant and bar fit out cost: what drives it (2026)",
     summary: "Restaurant and bar fit out cost comes down to extraction, power, drainage, the back bar and finishes. What drives price and programme, and what to check.",
     date: "2026-10-17",
+    updated: "2026-12-08",
     author: "Dave Groom",
     category: "Hospitality",
     readTime: "4 min",
     image: "images/leeds-bar-01-restaurant.jpg",
     featured: false,
-    body: `Most bar and restaurant budgets start with what the customer will see: the bar, the booths, the lighting, the tiles. Those matter, but the money and most of the programme risk sit in things the customer never notices, behind the kitchen wall and above the ceiling.
+    faqTitle: "Questions about restaurant and bar fit out cost",
+    faqs: [
+      ["What does a restaurant fit out cost?", "There is no honest single rate, because the cost is driven by things that vary from unit to unit: where the kitchen extraction can go, whether the power, gas and drainage need upgrading, the back-bar equipment and finishes that survive service. We price from the unit's details, the concept and an equipment list."],
+      ["What does a bar fit out cost?", "It depends mainly on the back bar and services. The back bar holds fridges, glass washers, ice machines, tills and the coffee machine, each needing power, water or drainage and ventilation, and draught beer needs a cooled cellar and a line route to the bar. Those, not the joinery finish, move the price most."],
+      ["What is the biggest risk in a restaurant fit out?", "Extraction. A commercial kitchen needs a canopy, ductwork, a fan and often odour control, and the landlord has to agree the route. External ductwork often needs planning permission, so find out where the extract can go before you sign the lease."],
+      ["Who should do the gas work in a restaurant fit out?", "A Gas Safe registered engineer. Where gas cooking sits under the canopy, the gas supply should be interlocked with the extraction so it shuts off if the fan stops."]
+    ],
+    body: `A restaurant fit out's cost is driven mostly by what customers never see: kitchen extraction, power, gas, water and drainage, and a back bar that is really a set of machines. Finishes come after. We don't publish one rate for a restaurant or bar, because those items vary so much between units; we price from the unit, the concept and the equipment list.
 
-Before I set up Tatton Projects, I delivered a [bar and restaurant fit-out in Leeds](https://www.tatton-projects.co.uk/work/leeds-bar) as project and contracts manager. The lessons from that kind of job are the ones I bring to every hospitality price we put together now.
+Most bar and restaurant budgets start with what the customer will see: the bar, the booths, the lighting, the tiles. Those matter, but the money and most of the programme risk sit in things the customer never notices, behind the kitchen wall and above the ceiling.
+
+Before founding Tatton Projects in 2020, I delivered a [bar and restaurant fit-out in Leeds](https://www.tatton-projects.co.uk/work/leeds-bar) as project and contracts manager. The lessons from that kind of job are the ones I bring to every hospitality price we put together now.
 
 ## Extraction decides whether the site works at all
 
@@ -4480,7 +4489,7 @@ From the front, the back bar looks like a piece of furniture. In practice it's a
 It also has to work for the people behind it. Where the glass washer sits, how many stations there are and how far staff walk on a busy night are decisions for the operator, made at the drawing stage, because the joinery is built off site and changes later are expensive.
 
 [image:leeds-bar-04-booths.jpg]
-[caption:Booth seating at the Leeds bar and restaurant, delivered by Dave as project and contracts manager before Tatton Projects was formed]
+[caption:Booth seating at the Leeds bar and restaurant, delivered by Dave Groom as project and contracts manager before founding Tatton Projects in 2020]
 
 ## Finishes that survive service
 
