@@ -245,10 +245,11 @@ function projectPage(p, i, all) {
   const _n = p.name.toLowerCase(), _t = primaryType.toLowerCase();
   const typePart = primaryType && !_n.includes(_t) && !_t.includes(_n) ? primaryType : '';
   const segs = [typePart, p.location].filter(Boolean).join(', ');
-  let title = `${p.name}${segs ? ' — ' + segs : ''} | Tatton Projects`;
-  if (title.length > 62) title = `${p.name}${typePart ? ' — ' + typePart : ''} | Tatton Projects`;
-  if (title.length > 62) title = `${p.name} | Tatton Projects`;
-  const desc = clip(p.blurb, 155);
+  /* optional p.seoTitle / p.metaDescription override the generated title and description */
+  let title = p.seoTitle ? `${p.seoTitle} | Tatton Projects` : `${p.name}${segs ? ' — ' + segs : ''} | Tatton Projects`;
+  if (!p.seoTitle && title.length > 62) title = `${p.name}${typePart ? ' — ' + typePart : ''} | Tatton Projects`;
+  if (!p.seoTitle && title.length > 62) title = `${p.name} | Tatton Projects`;
+  const desc = clip(p.metaDescription || p.blurb, 155);
 
   const others = all.filter((x) => x.id !== p.id).slice(0, 3);
 
@@ -630,7 +631,8 @@ function blogPostPage(p, all) {
   const img = p.image ? `${SITE}/${p.image}` : `${SITE}/images/sentric-01-lounge.jpg`;
   const base = p.seoTitle || p.title;
   const title = `${base} | Tatton Projects`.length > 65 ? base : `${base} | Tatton Projects`;
-  const desc = clip(p.summary, 155);
+  /* optional p.metaDescription: the search snippet, when it should differ from the on-page summary */
+  const desc = clip(p.metaDescription || p.summary, 155);
   /* related posts: same category first, then the rest in list order (newest first) */
   const rest = all.filter((x) => x.slug !== p.slug);
   const others = rest.filter((x) => x.category === p.category)

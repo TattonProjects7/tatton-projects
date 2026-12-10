@@ -262,6 +262,8 @@ const PROJECTS = [
       { src: "images/knutsford-07-gable.jpg",    cap: "Rear gable and garden elevation" }
     ],
     blurb: "An empty plot to a finished family home. Brick and flint elevations, slate roof, built from the ground up.",
+    seoTitle: "New Build House Knutsford, circa £400K",
+    metaDescription: "A new build home in Knutsford: an empty plot to a finished brick and flint family home under a slate roof, circa £400K, built by Tatton Projects. Photos.",
     overview: "A field, and then a house.\nThis is the whole point of what we do: someone owned a plot, and we took it from a line on a drawing to a home with the keys handed over. Groundworks, substructure, structural frame, brick and flint elevations, roof, first fix, second fix, finishes, landscaping.\nIf you own a plot and don't know what it's worth or what it costs to build out — that's the conversation to have with us.",
     facts: { "Contract": "New build — design and build", "Value": "circa £400,000", "Duration": "", "Status": "Complete" },
     scope: [
@@ -343,6 +345,8 @@ const PROJECTS = [
       { src: "images/didsbury-09-bathroom-brass.jpg", cap: "Brass high-level cistern — the detail work carried into the bathrooms" }
     ],
     blurb: "A rear extension with a full kitchen install — bookmatched marble island, minimal-frame sliders — plus a complete staircase railing and handrail replacement through the house.",
+    seoTitle: "House Extension Didsbury, circa £160K",
+    metaDescription: "A rear house extension in Didsbury, circa £160K: full kitchen with a bookmatched marble island, minimal-frame sliders and a new staircase rail. Photos.",
     overview: "A rear extension in Didsbury, delivered with the kitchen installed and finished — not left as a shell.\nBookmatched marble island and splashback, dark cabinetry, minimal-frame sliding glazing onto the garden, and skylights over the working end of the room.\nAlongside the extension we replaced the full staircase railing and handrail through the house — new oak handrail, painted spindles, and panelled under-stair storage built to the stair line.",
     facts: { "Contract": "Extension, kitchen install and staircase", "Value": "circa £160,000", "Duration": "", "Status": "Complete" },
     scope: [
@@ -533,6 +537,8 @@ const PROJECTS = [
       { src: "images/leeds-bar-04-booths.jpg", cap: "Booth seating beneath the steel stair" }
     ],
     blurb: "Bar and restaurant fit-out. Exposed brick and beams, blackened steel, spiral ductwork and a back bar built to be looked at.",
+    seoTitle: "Leeds Restaurant & Bar Fit Out",
+    metaDescription: "Leeds restaurant and bar fit-out, delivered by Dave Groom before founding Tatton Projects in 2020: exposed brick, blackened steel and a show back bar.",
     overview: "A hospitality fit-out where the building was the design. Exposed brick, original beams, blackened steel screens and a raw concrete floor — with all the services run on show rather than hidden.\nThat's harder than it looks. When the ductwork, conduit and steelwork are the finish, every bracket and every joint is a snag. Nothing gets covered up.",
     facts: { "Contract": "Bar and restaurant fit-out", "Value": "", "Duration": "", "Status": "Complete" },
     scope: [
