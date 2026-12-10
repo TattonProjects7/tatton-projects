@@ -34,6 +34,158 @@
 const POSTS = [
 
   {
+    slug: "do-i-need-a-structural-engineer-for-an-extension",
+    title: "Do I need a structural engineer for an extension?",
+    seoTitle: "Do I need a structural engineer for an extension?",
+    summary: "Most extensions need a structural engineer's calculations for steels, lintels and foundations. When you do, what the engineer produces and who arranges it.",
+    metaDescription: "Most extensions need a structural engineer's calculations for steels, lintels and foundations. When you do, what they produce and who arranges it.",
+    date: "2026-12-10",
+    author: "Dave Groom",
+    category: "Advice",
+    readTime: "5 min",
+    image: "images/wilmslow-02-during.jpg",
+    featured: false,
+    faqTitle: "Common questions about structural engineers and extensions",
+    faqs: [
+      ["Do I need a structural engineer for a single storey extension?", "Usually, yes. Opening up the back of the house into a single-storey extension almost always means a steel beam, and Building Control will want calculations showing it, its padstones and the foundations will carry the load. A very simple extension built to the guidance in Approved Document A may need less, so ask your building control body early."],
+      ["Do I need steel calculations for an extension?", "If the extension needs a steel beam, yes. Building Control will expect a structural engineer's calculations and details for the beam, what it bears on and how it connects, before it goes in. Your builder should not be choosing the steel size on site."],
+      ["Who arranges the structural engineer?", "Usually whoever is producing the Building Regulations drawings, whether that's your architect or technologist, or the builder on a design-and-build job. Agree who appoints the engineer and who pays their fee before the drawings start."],
+      ["Does a structural engineer need to visit the house?", "Often, yes, especially where walls are coming out or the existing structure is unclear. The engineer needs to know what's carrying what. Opening up during the build can still reveal something different, and the engineer then updates the design."]
+    ],
+    body: `Usually, yes. Almost every extension needs a steel beam, a lintel over a new opening, or foundations that Building Control will want proved. Approved Document A sets out what the structure must do, and a structural engineer's calculations and details are how most extensions show it. A very simple single-storey extension may need less, but that's the exception.
+
+The engineer isn't there to slow the job down. Their calculations are what the builder builds from and what Building Control checks the work against.
+
+## When does an extension need structural calculations?
+
+These are the usual triggers on a house extension:
+
+- **Opening up the back wall.** Joining the extension to the house almost always means a steel beam where the wall was, sitting on padstones.
+- **Removing internal walls.** If a wall is carrying floors or a roof, its load has to go somewhere. See [removing a load-bearing wall](https://www.tatton-projects.co.uk/blog/removing-a-load-bearing-wall).
+- **Two storeys or a heavy roof.** More load on the foundations, and often steels at first floor too.
+- **Wide glazing.** Large sliders and bifolds need a beam above them that won't deflect.
+- **Poor or uncertain ground, trees or drains.** The foundation design changes, and the engineer specifies it.
+
+## What does a structural engineer actually produce?
+
+Calculations showing each beam, lintel and foundation is the right size, and drawings or details showing how it goes together: bearings, padstones, connections and fire protection where needed. These go to Building Control with the rest of the Building Regulations package.
+
+Planning drawings don't include any of this. A builder pricing from planning drawings alone is guessing at the structure, which is why so many extension quotes move once the calculations arrive.
+
+## Is it a legal requirement?
+
+The legal requirement is that the work complies with the Building Regulations 2010, including Part A on structure, and an extension is building work under them. The regulations don't say a structural engineer must do the design.
+
+In practice, Building Control has to be satisfied the structure works. For a steel beam or anything beyond the simple cases covered by the guidance in Approved Document A, calculations from an engineer are how that's shown.
+
+## Who arranges the engineer, and when?
+
+Usually whoever draws the Building Regulations package, which might be your architect, an architectural technologist, or the builder on a design-and-build job. [Do I need an architect for an extension?](https://www.tatton-projects.co.uk/blog/do-i-need-an-architect-for-an-extension) covers those routes.
+
+Get the calculations before you ask builders for fixed prices. Steel, padstones and foundation depths are real costs, and quotes are only comparable when everyone prices the same structure.
+
+## Does the structure affect the party wall and the neighbours?
+
+Often. Cutting a steel into a party wall, or digging foundations near a neighbour's, is work you must give notice for under the Party Wall Act. GOV.UK says notice goes between two months and a year before work starts, so the engineer's design needs to be ready early. See [the Party Wall Act explained](https://www.tatton-projects.co.uk/blog/party-wall-act-explained).
+
+## What has the structure involved on our extensions?
+
+On our [Wilmslow house](https://www.tatton-projects.co.uk/work/wilmslow-house), circa £375,000, the full-width rear extension came with structural alterations and steelwork through a 1930s detached house taken back to brick.
+
+[image:wilmslow-02-during.jpg]
+[caption:Wilmslow: the rear extension going in on a 1930s detached house]
+
+The [Didsbury extension](https://www.tatton-projects.co.uk/work/didsbury-extension), circa £160,000, was a single-storey rear extension with structural alterations and steelwork, opening the kitchen to the garden through minimal-frame sliders and rooflights. In Hale, a basement conversion needed structural underpinning beneath the existing house.
+
+## What does Building Control check on site?
+
+Building Control inspects at set stages, including foundations, and will want to see the steel in place before it's covered up. [What Building Control inspect on an extension](https://www.tatton-projects.co.uk/blog/building-control-inspections-extension) goes through them.
+
+If you're planning an extension, send us the drawings and calculations if you have them, or the house and what you want from it. More on how we work is on our [extension builders in Hale](https://www.tatton-projects.co.uk/extension-builders-hale) page.
+
+## Sources
+
+- [Structure: Approved Document A](https://www.gov.uk/government/publications/structure-approved-document-a), GOV.UK
+- [The Building Regulations 2010, regulation 3 (meaning of building work)](https://www.legislation.gov.uk/uksi/2010/2214/regulation/3), legislation.gov.uk
+- [Building regulations approval](https://www.gov.uk/building-regulations-approval), GOV.UK
+- [Party walls and building work](https://www.gov.uk/party-walls-building-works), GOV.UK`
+  },
+
+  {
+    slug: "office-fit-out-building-regulations",
+    title: "Does an office fit-out need Building Regulations approval?",
+    seoTitle: "Office fit-out Building Regulations: approval and sign-off",
+    summary: "Most office fit-outs need Building Regulations approval, and offices must use a full plans application. What counts, Cat A vs Cat B, and how sign-off works.",
+    metaDescription: "Most office fit-outs need Building Regulations approval, and offices must use full plans. What counts as building work and how sign-off works.",
+    date: "2026-12-10",
+    author: "Dave Groom",
+    category: "Fit-out",
+    readTime: "5 min",
+    image: "images/stockport-02-positions.jpg",
+    featured: false,
+    faqTitle: "Common questions about Building Regulations and office fit-outs",
+    faqs: [
+      ["Does a Cat A fit-out need Building Regulations approval?", "Usually. A Cat A fit-out puts in or changes lighting, heating, cooling and ventilation, and often toilets, which are controlled services or fittings under the Building Regulations. Ceilings and raised floors on their own may not be, so check the scope with a building control body."],
+      ["Can I use a building notice for an office fit-out?", "No. Regulation 12(3) of the Building Regulations 2010 says that where the Regulatory Reform (Fire Safety) Order 2005 applies to the building, which it does to offices, you must make a full plans application. A registered building control approver is the other route."],
+      ["Who signs off an office fit-out?", "The building control body you chose: the local authority's building control or a registered building control approver. When the work is complete and they're satisfied, you get a completion certificate. GOV.UK says that usually follows within eight weeks of completion."],
+      ["Do I need Building Regulations for new office partitions?", "Often, yes. New partitions can change escape routes and travel distances, and that makes the work a material alteration under the regulations. Glass meeting rooms and pods in an open floor still need checking against the fire strategy."]
+    ],
+    body: `Most office fit-outs do. Moving partitions that change escape routes, adding toilets or kitchens, and new lighting, heating or cooling all count as building work under the Building Regulations 2010. Because offices fall under the Fire Safety Order, the application has to be full plans, not a building notice, and the job finishes with a completion certificate.
+
+Planning permission is a separate question. Work only to the inside of an office usually isn't development, but Building Regulations still apply to it.
+
+## Which fit-out work counts as building work?
+
+Regulation 3 of the Building Regulations 2010 defines building work. On an office fit-out, three parts matter most:
+
+- **Material alterations.** Work that would make the building worse against structure, fire escape and warning, internal fire spread, fire service access, or access and toilets. New partitions that change escape routes are the common one.
+- **Controlled services and fittings.** GOV.UK lists fixed air conditioning, heating systems and new bathrooms among the work that can need approval.
+- **Underpinning or structure.** Rare in a fit-out, but new openings in walls or floors bring Part A in.
+
+## Is a Cat A or Cat B fit-out different?
+
+The rules are the same; the scope changes which parts apply. A Cat A fit-out typically brings lighting, heating, cooling and ventilation, so the energy and services rules come in. A Cat B fit-out adds partitions, meeting rooms, kitchens and toilets, so escape routes and access matter more.
+
+Our [Cat A and Cat B fit-out](https://www.tatton-projects.co.uk/cat-a-cat-b-fit-out) page explains the split.
+
+## Why can't an office fit-out use a building notice?
+
+Regulation 12(3) says that where the Regulatory Reform (Fire Safety) Order 2005 applies to a building, or will after the work, you must make a full plans application. Offices are workplaces, so the Order applies.
+
+GOV.UK says a full plans decision comes within five weeks, or two months with your consent. Build that into the programme. Alternatively, a registered building control approver can be appointed instead of the council.
+
+## Who signs off the work, and when?
+
+The building control body you chose inspects the work and, when it's satisfied, issues a completion certificate. GOV.UK says that usually comes within eight weeks of completion, as long as the work complies.
+
+If you lease the floor, the landlord will usually want that certificate under the [licence to alter](https://www.tatton-projects.co.uk/blog/licence-to-alter-office-fit-out). Keep it with the electrical certificates and as-built drawings.
+
+## What changes for the fire risk assessment?
+
+Separately from Building Regulations, the Fire Safety Order makes the employer or person in control of the premises responsible for a fire risk assessment. A new layout means that assessment needs reviewing before people move back in.
+
+[Fire safety in office fit-outs](https://www.tatton-projects.co.uk/blog/fire-safety-in-office-fit-outs) goes through compartments, fire doors and escape routes in more detail.
+
+## What does this look like on a live office?
+
+On an occupied office, we re-floored the walkways and built a new communal toilet block with showers, a changing room and an accessible WC, while the building stayed open. New toilets and accessible facilities are exactly the kind of work the access rules cover.
+
+[image:office-walkways-07-cubicles-installed.jpg]
+[caption:Occupied office: the new communal toilet block with its cubicle system installed]
+
+Our [Stockport service centre](https://www.tatton-projects.co.uk/work/stockport-service-centre) fit-out, circa £175,000, was delivered in a building that never closed for a day: ninety-plus staffed positions stayed open to the public, with the work phased and done out of hours where needed.
+
+If you're planning a fit-out, send the floor plan and what the space needs to do. More is on our [office fit-out Manchester](https://www.tatton-projects.co.uk/office-fit-out-manchester) page.
+
+## Sources
+
+- [The Building Regulations 2010, regulation 3 (meaning of building work)](https://www.legislation.gov.uk/uksi/2010/2214/regulation/3) and [regulation 12 (full plans where the Fire Safety Order applies)](https://www.legislation.gov.uk/uksi/2010/2214/regulation/12), legislation.gov.uk
+- [Building regulations approval](https://www.gov.uk/building-regulations-approval), GOV.UK
+- [Fire safety: Approved Document B](https://www.gov.uk/government/publications/fire-safety-approved-document-b), GOV.UK
+- [The Regulatory Reform (Fire Safety) Order 2005](https://www.legislation.gov.uk/uksi/2005/1541/contents), legislation.gov.uk`
+  },
+
+  {
     slug: "shopfitting-altrincham",
     title: "Shopfitting in Altrincham town centre: which consents does a new shop need?",
     seoTitle: "Shopfitting Altrincham: shopfronts, signs and consents",
@@ -2427,6 +2579,8 @@ When the job is finished you should have the engineer's calculations and drawing
 
 Structural alterations are the whole business of our sister company, [The Load Bearing Company](https://www.theloadbearingcompany.co.uk). Opening up the back of a house for an extension usually involves exactly this kind of work, which is why it is part of how we run [extensions in Altrincham](https://www.tatton-projects.co.uk/extension-builders-altrincham) and across Cheshire.
 
+
+The same goes for the rest of an extension: [do I need a structural engineer for an extension?](https://www.tatton-projects.co.uk/blog/do-i-need-a-structural-engineer-for-an-extension) covers when calculations are needed and who arranges them.
 ## Before you ask for a price
 
 Send us photos of the wall from both sides, the ceiling and floor above it, and any drawings you have. We'll tell you what is likely to be involved, who you'll need, and roughly what it means for the budget, before anyone starts knocking anything down.`
@@ -2502,6 +2656,8 @@ When the work is finished and building control is satisfied, the council issues 
 
 When you sell, the buyer's solicitor will ask whether any extension or structural work had building regulations approval, and for the paperwork that proves it. Without it, the sale can stall, and the options are not great. One is to apply to the council to regularise the work after the event, which can mean opening parts of it up for inspection. The other is an indemnity policy, which deals with the legal risk but says nothing about whether the extension was built properly.
 
+
+Building Control will check the structure against the engineer's calculations. [Do I need a structural engineer for an extension?](https://www.tatton-projects.co.uk/blog/do-i-need-a-structural-engineer-for-an-extension) explains what those cover.
 ## How we deal with it
 
 Before we start an extension, we agree with the client and the designer who is applying for building control and by which route, and the inspection stages go into the programme. The person who priced the job is the one running it on site, so the inspector's questions get answered there and then rather than passed along a chain.
@@ -3840,6 +3996,8 @@ Beyond that, a few habits keep the licence from holding up the start:
 
 **Raise it at lease stage.** If you're taking new space, talk to your solicitor about the fit-out while the lease terms are still being agreed, not afterwards.
 
+
+Landlords usually want the Building Regulations completion certificate at the end. [Does an office fit-out need Building Regulations approval?](https://www.tatton-projects.co.uk/blog/office-fit-out-building-regulations) explains how that sign-off works.
 ## Where we come in
 
 On office fit-outs we provide the method statements, programme and insurance details landlords ask for, and we work with your designer on the drawings the landlord's surveyor needs to see. Send us the floor plan, your proposed layout and the building's fit-out guide if there is one, and we'll tell you what the landlord is likely to want and what the guide means for price and programme. Our [office fit-out in Manchester](https://www.tatton-projects.co.uk/office-fit-out-manchester) page has more on how we run commercial jobs, and our rates are in [what an office fit-out costs per square foot](https://www.tatton-projects.co.uk/blog/office-fit-out-cost-per-square-foot-manchester).`
@@ -4928,6 +5086,8 @@ If the building is occupied, the fire strategy has to work every day of the job,
 
 Whoever is responsible for fire safety in the building needs to know about the works before they start. Their fire risk assessment should be kept under review, and a fit-out is exactly the kind of change that calls for a fresh look.
 
+
+Which fit-out work needs approval, and why offices must use a full plans application, is in [does an office fit-out need Building Regulations approval?](https://www.tatton-projects.co.uk/blog/office-fit-out-building-regulations)
 ## Sign-off: what you should be handed
 
 At the end you should receive the building control completion certificate, or a final certificate if a registered building control approver was used; commissioning certificates for the fire alarm and emergency lighting; the electrical installation certificate; the fire stopping register with photographs; fire door certification; and as-built drawings showing compartment lines and fire doors. Building regulations also require fire safety information about the work to be passed to the person responsible for the building.

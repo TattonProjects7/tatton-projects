@@ -1288,6 +1288,24 @@ Scope: Full front and back of house fit-out; Bar construction and back bar; Expo
 
 ## Articles
 
+- [Do I need a structural engineer for an extension?](https://www.tatton-projects.co.uk/blog/do-i-need-a-structural-engineer-for-an-extension): Most extensions need a structural engineer's calculations for steels, lintels and foundations. When you do, what the engineer produces and who arranges it.
+  Q: Do I need a structural engineer for a single storey extension?
+  A: Usually, yes. Opening up the back of the house into a single-storey extension almost always means a steel beam, and Building Control will want calculations showing it, its padstones and the foundations will carry the load. A very simple extension built to the guidance in Approved Document A may need less, so ask your building control body early.
+  Q: Do I need steel calculations for an extension?
+  A: If the extension needs a steel beam, yes. Building Control will expect a structural engineer's calculations and details for the beam, what it bears on and how it connects, before it goes in. Your builder should not be choosing the steel size on site.
+  Q: Who arranges the structural engineer?
+  A: Usually whoever is producing the Building Regulations drawings, whether that's your architect or technologist, or the builder on a design-and-build job. Agree who appoints the engineer and who pays their fee before the drawings start.
+  Q: Does a structural engineer need to visit the house?
+  A: Often, yes, especially where walls are coming out or the existing structure is unclear. The engineer needs to know what's carrying what. Opening up during the build can still reveal something different, and the engineer then updates the design.
+- [Does an office fit-out need Building Regulations approval?](https://www.tatton-projects.co.uk/blog/office-fit-out-building-regulations): Most office fit-outs need Building Regulations approval, and offices must use a full plans application. What counts, Cat A vs Cat B, and how sign-off works.
+  Q: Does a Cat A fit-out need Building Regulations approval?
+  A: Usually. A Cat A fit-out puts in or changes lighting, heating, cooling and ventilation, and often toilets, which are controlled services or fittings under the Building Regulations. Ceilings and raised floors on their own may not be, so check the scope with a building control body.
+  Q: Can I use a building notice for an office fit-out?
+  A: No. Regulation 12(3) of the Building Regulations 2010 says that where the Regulatory Reform (Fire Safety) Order 2005 applies to the building, which it does to offices, you must make a full plans application. A registered building control approver is the other route.
+  Q: Who signs off an office fit-out?
+  A: The building control body you chose: the local authority's building control or a registered building control approver. When the work is complete and they're satisfied, you get a completion certificate. GOV.UK says that usually follows within eight weeks of completion.
+  Q: Do I need Building Regulations for new office partitions?
+  A: Often, yes. New partitions can change escape routes and travel distances, and that makes the work a material alteration under the regulations. Glass meeting rooms and pods in an open floor still need checking against the fire strategy.
 - [Shopfitting in Altrincham town centre: which consents does a new shop need?](https://www.tatton-projects.co.uk/blog/shopfitting-altrincham): Fitting out a shop in Altrincham: the town-centre conservation areas, when a new shopfront needs planning, why illuminated signs need advertisement consent there, and how a shopfit runs.
 - [Office refurbishment in Manchester: should you refurbish your office or move?](https://www.tatton-projects.co.uk/blog/office-refurbishment-manchester): Should you refurbish your Manchester office or move? What each costs on our rates, the questions that decide it, MEES, and refurbishing while you stay in.
 - [Fitting out an office in Knutsford town centre: what changes in a listed or conservation-area building?](https://www.tatton-projects.co.uk/blog/office-fit-out-knutsford): Fitting out an office or commercial unit in Knutsford's town-centre conservation area: listed building consent for internal work, signs, Article 4, Building Regulations and our fit-out rates.
