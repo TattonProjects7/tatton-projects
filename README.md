@@ -54,6 +54,9 @@ your homepage.
     vercel.json      caching, security headers, redirect from tattonprojects.co.uk
     images/          all photography
     robots.txt · sitemap.xml · llms.txt (plain-text summary for AI assistants)
+    sitemap-lastmod.json  the date each page's content last changed, used for
+                          <lastmod> in sitemap.xml. The build updates it; run
+                          `npm run build` before committing and commit it too.
 
 ## Built-in SEO
 
@@ -61,7 +64,7 @@ your homepage.
 - FAQPage schema on home and costs → eligible for expanded Google results
 - GeneralContractor + Service schema → local pack eligibility
 - Blog schema, generated from posts.js so it can't drift
-- Image sitemap covering every project photo
+- Image sitemap covering every project photo, with a real lastmod per page
 - 19 service areas named in copy and schema
 - Semantic HTML, skip links, aria labels, alt text throughout
 

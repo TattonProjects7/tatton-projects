@@ -107,8 +107,8 @@ Send us the unit's address, the lease plan and the brand's design pack if you ha
   {
     slug: "office-refurbishment-manchester",
     title: "Office refurbishment in Manchester: should you refurbish your office or move?",
-    seoTitle: "Office refurbishment Manchester: refurbish or relocate?",
-    summary: "For Manchester businesses weighing up an office refurbishment against a move: what each costs on our published rates, the questions that decide it, MEES, and refurbishing while you stay in.",
+    seoTitle: "Should You Refurbish Your Office or Move?",
+    summary: "Should you refurbish your Manchester office or move? What each costs on our rates, the questions that decide it, MEES, and refurbishing while you stay in.",
     date: "2026-11-16",
     author: "Dave Groom",
     category: "Fit-out",
@@ -173,7 +173,7 @@ If you lease the floor, you'll also need the landlord's licence for alterations.
 
 ## How do you get a straight answer?
 
-Send us the floor plan, the address and what isn't working. We'll look at the services and give you a written cost plan for refurbishing, which you can set against the cost of a move. More is on our [office fit-out in Manchester](https://www.tatton-projects.co.uk/office-fit-out-manchester), [commercial refurbishment in Manchester](https://www.tatton-projects.co.uk/commercial-refurbishment-manchester), [commercial refurbishment specialists in Manchester and Altrincham](https://www.tatton-projects.co.uk/office-fit-out-altrincham) and [builders in Manchester](https://www.tatton-projects.co.uk/builders-manchester) pages.
+Send us the floor plan, the address and what isn't working. We'll look at the services and give you a written cost plan for refurbishing, which you can set against the cost of a move. More is on our [office fit-out in Manchester](https://www.tatton-projects.co.uk/office-fit-out-manchester), [commercial refurbishment in Manchester](https://www.tatton-projects.co.uk/commercial-refurbishment-manchester), [office fit-out in Altrincham](https://www.tatton-projects.co.uk/office-fit-out-altrincham) and [builders in Manchester](https://www.tatton-projects.co.uk/builders-manchester) pages.
 
 ## Sources
 
@@ -243,7 +243,7 @@ For scale, our compact, high-specification office in Stockport, with a frameless
 
 ## How do you get started?
 
-Send us the address, the lease plan and what the office needs to do. We'll check the building's status with you and give you a written cost plan from the person who would run the job. More is on our [builders in Knutsford](https://www.tatton-projects.co.uk/builders-knutsford), [fit-out contractors in Cheshire](https://www.tatton-projects.co.uk/fit-out-contractors-cheshire) and [commercial refurbishment specialists](https://www.tatton-projects.co.uk/office-fit-out-altrincham) pages, and the rates are broken down in [office fit-out cost in Manchester](https://www.tatton-projects.co.uk/blog/office-fit-out-cost-per-square-foot-manchester).
+Send us the address, the lease plan and what the office needs to do. We'll check the building's status with you and give you a written cost plan from the person who would run the job. More is on our [builders in Knutsford](https://www.tatton-projects.co.uk/builders-knutsford), [fit-out contractors in Cheshire](https://www.tatton-projects.co.uk/fit-out-contractors-cheshire) and [office fit-out in Altrincham](https://www.tatton-projects.co.uk/office-fit-out-altrincham) pages, and the rates are broken down in [office fit-out cost in Manchester](https://www.tatton-projects.co.uk/blog/office-fit-out-cost-per-square-foot-manchester).
 
 ## Sources
 
@@ -912,7 +912,7 @@ Working around a live business typically adds 10 to 25 per cent, for out-of-hour
 
 ## How do you get a price?
 
-Send the floor plan or the address, and what the space needs to do. You'll get a written cost plan from the person who would run the job. More is on our [builders in Wilmslow](https://www.tatton-projects.co.uk/builders-wilmslow), [fit-out contractors in Cheshire](https://www.tatton-projects.co.uk/fit-out-contractors-cheshire) and [commercial refurbishment specialists](https://www.tatton-projects.co.uk/office-fit-out-altrincham) pages, and the rates are broken down in [office fit-out cost in Manchester](https://www.tatton-projects.co.uk/blog/office-fit-out-cost-per-square-foot-manchester).
+Send the floor plan or the address, and what the space needs to do. You'll get a written cost plan from the person who would run the job. More is on our [builders in Wilmslow](https://www.tatton-projects.co.uk/builders-wilmslow), [fit-out contractors in Cheshire](https://www.tatton-projects.co.uk/fit-out-contractors-cheshire) and [office fit-out in Altrincham](https://www.tatton-projects.co.uk/office-fit-out-altrincham) pages, and the rates are broken down in [office fit-out cost in Manchester](https://www.tatton-projects.co.uk/blog/office-fit-out-cost-per-square-foot-manchester).
 
 ## Sources
 
@@ -1003,7 +1003,7 @@ Send the address, some photos and what you want the kitchen to do. We'll visit, 
   {
     slug: "office-construction-cost-per-square-metre",
     title: "Office construction costs per square metre: new build versus fit-out",
-    seoTitle: "Office fit out costs per square metre and sq ft (2026)",
+    seoTitle: "Office Fit Out Costs per Square Metre, 2026",
     summary: "Office fit out costs per square metre in 2026: Cat A £480–£750, Cat B £750–£1,180, high-spec Cat B from £1,180 per sq m, ex VAT, and what moves the rate.",
     date: "2026-11-16",
     updated: "2026-12-06",
@@ -1014,7 +1014,7 @@ Send the address, some photos and what you want the kitchen to do. We'll visit, 
       ["What are office fit out costs per square foot?", "£45 to £70 per sq ft for a Cat A refresh, £70 to £110 for a standard Cat B and £110 to £180 and upwards for a high-specification Cat B, excluding VAT and furniture. The full table is on our [cost guide](/costs)."],
       ["How do you convert a cost per square foot to a cost per square metre?", "Multiply by 10.764, because one square metre is 10.764 square feet. £70 per sq ft is roughly £750 per square metre, and £110 per sq ft is roughly £1,180."],
       ["What is the biggest line in an office fit out cost?", "Mechanical and electrical. On a typical £110 per sq ft Cat B it is 30 to 40 per cent of the cost, and if one quote is well under the others, the gap is usually there."],
-      ["Does fitting out an occupied office cost more?", "Yes. Working around a live business typically adds 10 to 25 per cent for out-of-hours labour, phased handbacks, dust and route separation and security. What a [Cat A fit out](/blog/cat-a-plus-fit-out-explained) includes is explained separately."]
+      ["Does fitting out an occupied office cost more?", "Yes. Working around a live business typically adds 10 to 25 per cent for out-of-hours labour, phased handbacks, dust and route separation and security. What a [Cat A fit out](/cat-a-cat-b-fit-out) includes is explained separately."]
     ],
     category: "Cost",
     readTime: "6 min",
@@ -1028,7 +1028,7 @@ Those figures are our published per square foot rates converted to square metres
 
 These are all-in fit-out rates for Manchester and the North West in 2026, measured on net internal area, excluding VAT, professional fees and loose furniture. One square metre is 10.764 square feet, and the square metre figures are rounded.
 
-- **Cat A refresh:** £45 to £70 per sq ft, or roughly £480 to £750 per sq m. Ceilings, lighting, raised floor, basic mechanical and electrical, decoration. What a [Cat A fit out](/blog/cat-a-plus-fit-out-explained) includes is explained separately.
+- **Cat A refresh:** £45 to £70 per sq ft, or roughly £480 to £750 per sq m. Ceilings, lighting, raised floor, basic mechanical and electrical, decoration. What a [Cat A fit out](/cat-a-cat-b-fit-out) includes is explained separately.
 - **Standard Cat B:** £70 to £110 per sq ft, or roughly £750 to £1,180 per sq m. Partitions, meeting rooms, tea point, carpet, data cabling, basic joinery.
 - **High-specification Cat B:** £110 to £180 per sq ft and upwards, or roughly £1,180 to £1,940 per sq m and upwards. Bespoke joinery, feature lighting, acoustic treatment, integrated AV.
 
@@ -1340,8 +1340,8 @@ For a straightforward single-storey extension, any of the specialists above is w
   {
     slug: "best-office-fit-out-contractors-manchester",
     title: "Best office fit-out contractors in Manchester (2026): nationals, regionals and the owner-managed option",
-    seoTitle: "Office fit out Manchester: 2026 contractor shortlist",
-    summary: "Office fit out in Manchester: contractors compared by project size, 2026 Cat A from £45/sq ft and Cat B from £70, and five questions to ask first.",
+    seoTitle: "Best Office Fit Out Companies in Manchester",
+    summary: "The best office fit out companies in Manchester, grouped by job size: nationals, regionals and owner-managed, plus 2026 costs and five questions to ask.",
     date: "2026-10-29",
     author: "Dave Groom",
     category: "Fit-out",
@@ -1358,7 +1358,7 @@ Office fit-out in Manchester splits into three markets, and the contractors rare
 
 - **£1m and above, usually multi-floor or a whole building.** National fit-out specialists with design teams, cost consultants and bid teams. Procurement is formal, often through a project manager or agent.
 - **£250k to £1m, a floor or two.** Regional design-and-build firms with their own designers and site teams. Design-and-build in one contract is the norm here.
-- **£50k to £500k, a floor, a suite or a refresh of an occupied office.** Owner-managed contractors who price the job themselves and run it on site. This is where the [Cat A refresh](/blog/cat-a-plus-fit-out-explained), the landlord’s refurbishment and the growing company’s first proper office sit.
+- **£50k to £500k, a floor, a suite or a refresh of an occupied office.** Owner-managed contractors who price the job themselves and run it on site. This is where the [Cat A refresh](/cat-a-cat-b-fit-out), the landlord’s refurbishment and the growing company’s first proper office sit.
 
 Tell a firm honestly which band you are in and the good ones will say if it isn’t theirs.
 
@@ -3549,8 +3549,8 @@ Send us the location and the title plan. Within five working days you'll get a f
 
   {
     slug: "replacement-dwellings-cheshire",
-    title: "Knocking down and rebuilding a house: replacement dwellings explained",
-    seoTitle: "Replacement dwelling: knock down and rebuild (2026)",
+    title: "Replacement dwellings explained: knocking down and rebuilding a house",
+    seoTitle: "Replacement Dwellings: Knock Down & Rebuild",
     summary: "A replacement dwelling explained: when to knock down and rebuild, how planners and the Green Belt size test treat it, VAT, and 2026 build costs.",
     date: "2026-10-17",
     updated: "2026-12-08",
@@ -3683,8 +3683,8 @@ Send us your drawings, your plot or your office floor. For a plot, a location an
   {
     slug: "cat-a-plus-fit-out-explained",
     title: "Cat A+ and plug-and-play offices: what landlords are offering and why",
-    seoTitle: "Cat A fit out vs Cat A+: what landlords include",
-    summary: "What a Cat A fit out includes, how Cat A+ plug-and-play floors go further, what to check before you pay for one, and our 2026 cost per sq ft.",
+    seoTitle: "Cat A+ Fit Out: What Landlords Include",
+    summary: "What a Cat A+ or plug-and-play office floor includes, how it goes beyond a Cat A fit out, what to check before you pay for one, and our 2026 cost per sq ft.",
     date: "2026-10-17",
     updated: "2026-12-06",
     author: "Dave Groom",
@@ -4462,11 +4462,11 @@ Send us the room schedule, plans if you have them, what you want done to each ty
 
   {
     slug: "bar-and-restaurant-fit-out",
-    title: "Bar and restaurant fit-out: what drives the cost and the programme",
-    seoTitle: "Restaurant and bar fit out cost: what drives it (2026)",
-    summary: "Restaurant and bar fit out cost comes down to extraction, power, drainage, the back bar and finishes. What drives price and programme, and what to check.",
+    title: "Restaurant and bar fit-out cost: what drives the price and the programme",
+    seoTitle: "Hospitality, Bar & Restaurant Fit Out Cost",
+    summary: "Restaurant, bar and hospitality fit out cost comes down to extraction, power, gas, drainage, the back bar and finishes: what drives it, and what to check.",
     date: "2026-10-17",
-    updated: "2026-12-08",
+    updated: "2026-12-10",
     author: "Dave Groom",
     category: "Hospitality",
     readTime: "4 min",
@@ -4475,11 +4475,12 @@ Send us the room schedule, plans if you have them, what you want done to each ty
     faqTitle: "Questions about restaurant and bar fit out cost",
     faqs: [
       ["What does a restaurant fit out cost?", "There is no honest single rate, because the cost is driven by things that vary from unit to unit: where the kitchen extraction can go, whether the power, gas and drainage need upgrading, the back-bar equipment and finishes that survive service. We price from the unit's details, the concept and an equipment list."],
+      ["What does a hospitality fit out cost?", "For a restaurant, bar, cafe or hotel food and beverage space, the cost is set by the same few things: the kitchen extraction and where it can run, upgrades to power, gas and drainage, the back-bar and kitchen equipment, and finishes that survive service. If the venue keeps trading during the works, out-of-hours working and phasing add to it, typically 10 to 25 per cent on our published rates for occupied buildings."],
       ["What does a bar fit out cost?", "It depends mainly on the back bar and services. The back bar holds fridges, glass washers, ice machines, tills and the coffee machine, each needing power, water or drainage and ventilation, and draught beer needs a cooled cellar and a line route to the bar. Those, not the joinery finish, move the price most."],
       ["What is the biggest risk in a restaurant fit out?", "Extraction. A commercial kitchen needs a canopy, ductwork, a fan and often odour control, and the landlord has to agree the route. External ductwork often needs planning permission, so find out where the extract can go before you sign the lease."],
       ["Who should do the gas work in a restaurant fit out?", "A Gas Safe registered engineer. Where gas cooking sits under the canopy, the gas supply should be interlocked with the extraction so it shuts off if the fan stops."]
     ],
-    body: `A restaurant fit out's cost is driven mostly by what customers never see: kitchen extraction, power, gas, water and drainage, and a back bar that is really a set of machines. Finishes come after. We don't publish one rate for a restaurant or bar, because those items vary so much between units; we price from the unit, the concept and the equipment list.
+    body: `A restaurant, bar or other hospitality fit out's cost is driven mostly by what customers never see: kitchen extraction, power, gas, water and drainage, and a back bar that is really a set of machines. Finishes come after. We don't publish one rate for a restaurant or bar, because those items vary so much between units; we price from the unit, the concept and the equipment list.
 
 Most bar and restaurant budgets start with what the customer will see: the bar, the booths, the lighting, the tiles. Those matter, but the money and most of the programme risk sit in things the customer never notices, behind the kitchen wall and above the ceiling.
 
@@ -4648,17 +4649,17 @@ If you've got a unit in a centre lined up, send us the fit-out guide, the lease 
   {
     slug: "building-a-self-storage-facility",
     title: "Building a self-storage facility: from bare site to trading",
-    seoTitle: "Self storage construction: building a facility step by step",
-    summary: "Self storage construction from slab to portal frame, cladding and roller shutters, with our circa £115,000 Pendrick Self Storage build as the example.",
+    seoTitle: "Building a Self Storage Facility: A Guide",
+    summary: "Building a self storage facility step by step: planning, slab, portal frame, cladding and roller shutters, with our circa £115,000 Pendrick build.",
     date: "2026-10-17",
-    updated: "2026-12-06",
+    updated: "2026-12-10",
     author: "Dave Groom",
     faqTitle: "Questions about self storage construction",
     faqs: [
       ["What does self storage construction involve?", "Planning permission, a site investigation and an engineer's design, then groundworks and a flat concrete slab, a steel portal frame, insulated wall and roof cladding, roller-shutter bays and personnel doors, services, and the external works. Building regulations approval and a completion certificate close it out."],
       ["How much does it cost to build a self storage facility?", "Our [Pendrick Self Storage](/work/pendrick-self-storage) build went from bare site to trading unit for circa £115,000. Every site is different, because the ground, the drainage, the size and the shutter count set the price, so you get a written cost plan for your site rather than a rate."],
       ["Does a self storage building need planning permission?", "A new building does. Storage generally falls within use class B8, storage or distribution, but check the position for your site with the council or a planning consultant, including any conditions on hours, access and parking."],
-      ["Why are self storage buildings steel portal frames?", "A portal frame gives a clear span with no internal columns, so the space inside can be divided however the operator wants. It is fabricated off site and bolted together on site. More is on our [industrial units and warehouses](/industrial-units-warehouses) page."],
+      ["Why are self storage buildings steel portal frames?", "A portal frame gives a clear span with no internal columns, so the space inside can be divided however the operator wants. It is fabricated off site and bolted together on site. More is on our [self storage construction](/industrial-units-warehouses) page."],
       ["Can an existing building be converted to self storage?", "Often, yes, and it can avoid building new. Our [building conversions](/building-conversions) page covers that route."]
     ],
     category: "Industrial",
@@ -4669,7 +4670,7 @@ If you've got a unit in a centre lined up, send us the fit-out guide, the lease 
 
 Self-storage looks like the simplest building there is: a slab, a frame, a skin and a row of doors. It is simple, and that's exactly why the few things that matter have to be done right, because there's nothing else to hide them behind.
 
-Our [Pendrick Self Storage](https://www.tatton-projects.co.uk/work/pendrick-self-storage) job went from bare site to trading unit for circa £115,000: a concrete slab, a steel portal frame, insulated cladding and a row of roller-shutter bays. Here is how a building like that comes together, and what to think about before you start. If you're planning one, our [industrial units and warehouses](https://www.tatton-projects.co.uk/industrial-units-warehouses) page sets out what we build.
+Our [Pendrick Self Storage](https://www.tatton-projects.co.uk/work/pendrick-self-storage) job went from bare site to trading unit for circa £115,000: a concrete slab, a steel portal frame, insulated cladding and a row of roller-shutter bays. Here is how a building like that comes together, and what to think about before you start. If you're planning one, our [self storage construction](https://www.tatton-projects.co.uk/industrial-units-warehouses) page sets out what we build.
 
 ## Before anything is built
 
@@ -4837,16 +4838,19 @@ If you have a floor in mind, send us the plan and a sense of what you want the s
 
   {
     slug: "fire-safety-in-office-fit-outs",
-    title: "Fire safety in an office fit-out: compartmentation, fire stopping and sign-off",
-    seoTitle: "Fire safety in an office fit-out explained",
-    summary: "How an office fit-out affects fire safety: compartments, fire stopping, doors, alarms, escape routes, working safely on site and the paperwork at sign-off.",
+    title: "Office fire compartmentation in a fit-out: fire stopping, fire doors and sign-off",
+    seoTitle: "Office Fire Compartmentation in a Fit-Out",
+    summary: "Office fire compartmentation and fire stopping in a fit-out: compartments, penetrations, fire doors, alarms, escape routes and the paperwork at sign-off.",
     date: "2026-10-17",
+    updated: "2026-12-10",
     author: "Dave Groom",
     category: "Regulations",
     readTime: "5 min",
     image: "images/stockport-01-floor.jpg",
     featured: false,
-    body: `Fit-outs change a building's fire safety whether anyone intends them to or not. New walls change escape routes, new cables and ducts pass through fire-resisting construction, and new rooms need covering by the alarm. Most of it ends up hidden above a ceiling or under a floor, which is exactly why it needs care.
+    body: `Office fire compartmentation divides a building into fire-resisting compartments, with walls, floors and doors that hold back fire and smoke for a set time so people can escape. A fit-out must not breach them: every cable, pipe or duct passing through a compartment wall or floor needs fire stopping, and fire doors must close and seal.
+
+Fit-outs change a building's fire safety whether anyone intends them to or not. New walls change escape routes, new cables and ducts pass through fire-resisting construction, and new rooms need covering by the alarm. Most of it ends up hidden above a ceiling or under a floor, which is exactly why it needs care.
 
 This is a builder's view of what has to happen. The building's fire strategy, your fire engineer and building control set the actual requirements, and the government's guidance, Approved Document B, is published on GOV.UK.
 
@@ -4957,7 +4961,7 @@ At Tatton, the person who prices the job is the person who runs it on site. We'r
 
 ## Getting a price from us
 
-Send us the drawings or a scope, the address, and how the building will be used while the work is going on. You'll get a price, and you'll have met the person who would run the job. If you're comparing several, [how to compare builders' quotes like for like](https://www.tatton-projects.co.uk/blog/how-to-compare-builders-quotes) will help. More on our commercial work is on our [commercial refurbishment](https://www.tatton-projects.co.uk/commercial-refurbishment-manchester) and [commercial refurbishment specialists in Manchester](https://www.tatton-projects.co.uk/office-fit-out-altrincham) pages.`
+Send us the drawings or a scope, the address, and how the building will be used while the work is going on. You'll get a price, and you'll have met the person who would run the job. If you're comparing several, [how to compare builders' quotes like for like](https://www.tatton-projects.co.uk/blog/how-to-compare-builders-quotes) will help. More on our commercial work is on our [commercial refurbishment in Manchester](https://www.tatton-projects.co.uk/commercial-refurbishment-manchester) and [office fit-out in Altrincham](https://www.tatton-projects.co.uk/office-fit-out-altrincham) pages.`
   },
 
   {

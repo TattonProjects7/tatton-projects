@@ -12,6 +12,7 @@
 
 const fs = require('fs');
 const path = require('path');
+const crypto = require('crypto');
 
 const SITE = 'https://www.tatton-projects.co.uk';
 
@@ -173,10 +174,14 @@ const footer = (depth) => {
       <a href="/builders-urmston">Builders in Urmston</a>
       <a href="/builders-didsbury">Builders in Didsbury</a>
       <a href="/house-renovations-altrincham">Kitchen refurbishment &amp; renovations Altrincham</a>
-      <a href="/office-fit-out-altrincham">Commercial refurbishment specialists Manchester</a>
+      <a href="/basement-conversions-altrincham">Basement conversions Altrincham</a>
+      <a href="/office-fit-out-manchester">Office fit-out Manchester</a>
+      <a href="/commercial-refurbishment-manchester">Commercial refurbishment Manchester</a>
+      <a href="/cat-a-cat-b-fit-out">Cat A &amp; Cat B fit-out</a>
+      <a href="/office-fit-out-altrincham">Office fit-out Altrincham</a>
       <a href="/office-fit-out-stockport">Office fit-out Stockport</a>
       <a href="/fit-out-contractors-cheshire">Fit-out &amp; shopfitters Cheshire</a>
-      <a href="/industrial-units-warehouses">Industrial units &amp; warehouses</a>
+      <a href="/industrial-units-warehouses">Self storage &amp; industrial units</a>
     </div>
   </div>
   <div class="foot-btm">
@@ -423,7 +428,7 @@ ${footer(1)}
       cp = document.getElementById('lbCap');
   [].forEach.call(document.querySelectorAll('.gal figure'), function (f) {
     f.addEventListener('click', function () {
-      im.src = f.dataset.src; cp.textContent = f.dataset.cap; lb.classList.add('on');
+      im.src = f.dataset.src; im.alt = f.dataset.cap || ''; cp.textContent = f.dataset.cap; lb.classList.add('on');
     });
   });
   if (lb) lb.addEventListener('click', function () { lb.classList.remove('on'); });
@@ -556,7 +561,18 @@ function renderPostBody(body) {
   let list = null;
   const closeList = () => { if (list) { out.push('<ul>' + list.join('') + '</ul>'); list = null; } };
 
-  lines.forEach((raw) => {
+  /* alt text for [image:...] = the [caption:...] on the next line, else the file name */
+  const altFor = (i, file) => {
+    for (let j = i + 1; j < lines.length; j++) {
+      const n = lines[j].trim();
+      if (!n) continue;
+      if (n.indexOf('[caption:') === 0) return n.slice(9).replace(/\]\s*$/, '').trim();
+      break;
+    }
+    return file.replace(/\.[a-z0-9]+$/i, '').replace(/[-_]+/g, ' ').replace(/\b\d+\b/g, '').replace(/\s+/g, ' ').trim();
+  };
+
+  lines.forEach((raw, i) => {
     const l = raw.trim();
     if (!l) { closeList(); return; }
     if (l.indexOf('## ') === 0) {
@@ -570,7 +586,7 @@ function renderPostBody(body) {
       closeList();
       const f = l.slice(7).replace(']', '').trim();
       out.push('<figure class="post-img"><img src="../images/' + esc(f) +
-               '" alt="" loading="lazy" onerror="var g=this.closest(\'figure\'); if(g) g.remove();"></figure>');
+               '" alt="' + esc(altFor(i, f)) + '" loading="lazy" onerror="var g=this.closest(\'figure\'); if(g) g.remove();"></figure>');
     } else if (l.indexOf('[caption:') === 0) {
       closeList();
       const c = l.slice(9).replace(']', '').trim();
@@ -800,6 +816,9 @@ function servicePage(s, all) {
       url: `${SITE}/`,
       telephone: '+441617062907',
       email: 'info@tattonprojects.co.uk',
+      image: `${SITE}/images/sentric-01-lounge.jpg`,
+      logo: `${SITE}/images/logo-horizontal-light-type.png`,
+      priceRange: '£££',
       address: {
         '@type': 'PostalAddress',
         streetAddress: 'Suite 15, Peel House, 30 The Downs',
@@ -807,7 +826,25 @@ function servicePage(s, all) {
         addressRegion: 'Greater Manchester',
         postalCode: 'WA14 2PX',
         addressCountry: 'GB'
-      }
+      },
+      geo: { '@type': 'GeoCoordinates', latitude: 53.3873, longitude: -2.3499 },
+      hasMap: 'https://www.google.com/maps?cid=5824344195692267786',
+      areaServed: [
+        { '@type': 'AdministrativeArea', name: 'Greater Manchester' },
+        { '@type': 'AdministrativeArea', name: 'Cheshire' },
+        { '@type': 'Country', name: 'United Kingdom' }
+      ],
+      memberOf: [
+        { '@type': 'Organization', name: 'Federation of Master Builders', url: 'https://www.fmb.org.uk/' },
+        { '@type': 'Organization', name: 'Constructionline', url: 'https://www.constructionline.co.uk/' }
+      ],
+      sameAs: [
+        'https://www.linkedin.com/company/tatton-projects/',
+        'https://www.instagram.com/tatton.projects/',
+        'https://www.google.com/maps?cid=5824344195692267786',
+        'https://www.youtube.com/@tattonprojects',
+        'https://find-and-update.company-information.service.gov.uk/company/17553626'
+      ]
     },
     areaServed: s.areaServed || [
       { '@type': 'AdministrativeArea', name: 'Greater Manchester' },
@@ -1225,9 +1262,35 @@ try {
     { loc: `${SITE}/walkthroughs`, pri: '0.8', freq: 'monthly' },
     { loc: `${SITE}/blog`, pri: '0.8', freq: 'weekly' },
     { loc: `${SITE}/services`, pri: '0.9', freq: 'monthly' }
-  ].concat(SERVICES.map((s) => ({ loc: `${SITE}/${s.id}`, pri: '0.9', freq: 'monthly' })))
+  ].concat(SERVICES.map((s) => ({ loc: `${SITE}/${s.id}`, pri: '0.9', freq: 'monthly', since: s.updated })))
    .concat(PROJECTS.map((p) => ({ loc: `${SITE}/work/${p.id}`, pri: '0.8', freq: 'yearly' })))
-   .concat(POSTS.map((p) => ({ loc: `${SITE}/blog/${p.slug}`, pri: '0.7', freq: 'yearly' })));
+   .concat(POSTS.map((p) => ({ loc: `${SITE}/blog/${p.slug}`, pri: '0.7', freq: 'yearly', since: p.updated || p.date })));
+
+  /* lastmod = the day a page's own content last changed, not the build date.
+     sitemap-lastmod.json keeps a fingerprint of each page's title, description
+     and <main> content (nav and footer don't count). A page whose fingerprint
+     changes gets today's date; the rest keep theirs. Run the build before you
+     commit so this file is committed alongside the change. */
+  const LASTMOD_FILE = path.join(__dirname, 'sitemap-lastmod.json');
+  let lastmods = {};
+  try { lastmods = JSON.parse(fs.readFileSync(LASTMOD_FILE, 'utf8')); } catch (e) { lastmods = {}; }
+  const pick = (html, re) => (html.match(re) || [''])[0];
+  const fingerprint = (html) => crypto.createHash('sha1')
+    .update(pick(html, /<title>[\s\S]*?<\/title>/) + pick(html, /<meta name="description"[^>]*>/) + (pick(html, /<main[\s\S]*<\/main>/) || html))
+    .digest('hex').slice(0, 16);
+  urls.forEach((u) => {
+    const file = path.join(__dirname, (u.loc.slice(SITE.length).replace(/^\//, '') || 'index') + '.html');
+    let html = '';
+    try { html = fs.readFileSync(file, 'utf8'); } catch (e) { /* no file: dated today below */ }
+    const hash = html ? fingerprint(html) : '';
+    const known = lastmods[u.loc];
+    if (known && known.hash === hash) u.lastmod = known.date;
+    else u.lastmod = (!known && u.since && u.since <= today) ? u.since : today;
+    lastmods[u.loc] = { hash, date: u.lastmod };
+  });
+  const keep = {};
+  urls.forEach((u) => { keep[u.loc] = lastmods[u.loc]; });
+  fs.writeFileSync(LASTMOD_FILE, JSON.stringify(keep, null, 1) + '\n');
 
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
@@ -1240,7 +1303,7 @@ ${urls.map((u) => {
       : '';
     return `  <url>
     <loc>${u.loc}</loc>
-    <lastmod>${today}</lastmod>
+    <lastmod>${u.lastmod}</lastmod>
     <changefreq>${u.freq}</changefreq>
     <priority>${u.pri}</priority>
 ${imgs}

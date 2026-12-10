@@ -1,0 +1,526 @@
+{
+ "https://www.tatton-projects.co.uk/": {
+  "hash": "1e63447c8fede136",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/work": {
+  "hash": "7bd443bc03876aa8",
+  "date": "2026-11-19"
+ },
+ "https://www.tatton-projects.co.uk/costs": {
+  "hash": "ae8422de40001672",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/finance": {
+  "hash": "46fdd93a45a451c9",
+  "date": "2026-11-19"
+ },
+ "https://www.tatton-projects.co.uk/walkthroughs": {
+  "hash": "334d81c4527422dc",
+  "date": "2026-11-19"
+ },
+ "https://www.tatton-projects.co.uk/blog": {
+  "hash": "9a125610659548ee",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/services": {
+  "hash": "cf0876268156ab34",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/office-fit-out-manchester": {
+  "hash": "d3233aea99be0eca",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/shopfitting-manchester": {
+  "hash": "d404c1f85e42c41d",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/commercial-refurbishment-manchester": {
+  "hash": "bbafb8abf45f9704",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/new-build-homes-cheshire": {
+  "hash": "98925e7a24f2abcb",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/housing-developments-cheshire": {
+  "hash": "05c661c474a7d722",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/extension-builders-altrincham": {
+  "hash": "d0d9074569b41895",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/extension-builders-hale": {
+  "hash": "2128487be7f627f7",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/cat-a-cat-b-fit-out": {
+  "hash": "6a868c60dc47cdf9",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/commercial-fit-out-uk": {
+  "hash": "36e119fa490c24a1",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/building-conversions": {
+  "hash": "02c6c358fadd1806",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/healthcare-fit-out": {
+  "hash": "8788abb0d0a6e3b2",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/hospitality-fit-out": {
+  "hash": "561eb60e97b4e196",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/builders-altrincham": {
+  "hash": "871bef24c232888f",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/house-renovations-altrincham": {
+  "hash": "db5cef356cbe1581",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/basement-conversions-altrincham": {
+  "hash": "8cfdc5069e7572e3",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/office-fit-out-altrincham": {
+  "hash": "e2ca2fff9551bd9c",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/builders-manchester": {
+  "hash": "bea507b529f5b9d0",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/extension-builders-manchester": {
+  "hash": "5d00231e4d38b1e6",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/home-builders-altrincham": {
+  "hash": "a8b86683770984bf",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/home-builders-manchester": {
+  "hash": "b2b4d07b3efc5d96",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/property-refurbishment-altrincham": {
+  "hash": "aef62928ef0c79d7",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/property-refurbishment-manchester": {
+  "hash": "1b44088c40383b59",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/industrial-units-warehouses": {
+  "hash": "4932a941803e6c19",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/builders-wilmslow": {
+  "hash": "73c482cef73d5621",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/builders-sale": {
+  "hash": "bb256f3269e289dd",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/builders-bowdon": {
+  "hash": "315715ee551e860a",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/builders-alderley-edge": {
+  "hash": "0b071047ccc82755",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/builders-knutsford": {
+  "hash": "1b511d04b67e289a",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/builders-mobberley": {
+  "hash": "15079469a9c1d8f6",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/builders-urmston": {
+  "hash": "4197f5b73ef0b960",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/builders-hale": {
+  "hash": "7218ccff9fc6f04c",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/builders-didsbury": {
+  "hash": "160689d4b889b494",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/fit-out-contractors-cheshire": {
+  "hash": "cd983411f6221066",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/office-fit-out-stockport": {
+  "hash": "275bb62a7e233e15",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/work/hale-basement-conversion": {
+  "hash": "a0ca18f52a7e3466",
+  "date": "2026-10-29"
+ },
+ "https://www.tatton-projects.co.uk/work/office-fit-out-walkways": {
+  "hash": "38e3fe5d2f179459",
+  "date": "2026-10-29"
+ },
+ "https://www.tatton-projects.co.uk/work/sentric-music": {
+  "hash": "8529dd87202f124b",
+  "date": "2026-10-29"
+ },
+ "https://www.tatton-projects.co.uk/work/stockport-service-centre": {
+  "hash": "e586baf438787bac",
+  "date": "2026-10-29"
+ },
+ "https://www.tatton-projects.co.uk/work/wilmslow-house": {
+  "hash": "260d501016a279a7",
+  "date": "2026-10-29"
+ },
+ "https://www.tatton-projects.co.uk/work/knutsford-new-build": {
+  "hash": "7a07d0c9aad40f2e",
+  "date": "2026-10-29"
+ },
+ "https://www.tatton-projects.co.uk/work/stockport-office": {
+  "hash": "fc42260366fab442",
+  "date": "2026-10-29"
+ },
+ "https://www.tatton-projects.co.uk/work/didsbury-extension": {
+  "hash": "960b765f72943102",
+  "date": "2026-10-29"
+ },
+ "https://www.tatton-projects.co.uk/work/didsbury-kitchen": {
+  "hash": "5c597f6ab0a64d37",
+  "date": "2026-10-29"
+ },
+ "https://www.tatton-projects.co.uk/work/pendrick-self-storage": {
+  "hash": "df6e8b6461fe9bf8",
+  "date": "2026-10-29"
+ },
+ "https://www.tatton-projects.co.uk/work/fossil": {
+  "hash": "faec30c88a6c122e",
+  "date": "2026-10-29"
+ },
+ "https://www.tatton-projects.co.uk/work/calvin-klein": {
+  "hash": "8a6ee58ae2948623",
+  "date": "2026-10-29"
+ },
+ "https://www.tatton-projects.co.uk/work/leeds-bar": {
+  "hash": "3037db95dba1d892",
+  "date": "2026-10-29"
+ },
+ "https://www.tatton-projects.co.uk/blog/shopfitting-altrincham": {
+  "hash": "5a472daf52a5caa3",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/blog/office-refurbishment-manchester": {
+  "hash": "dcf97fae72abea15",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/blog/office-fit-out-knutsford": {
+  "hash": "1184d40a95ef2852",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/blog/new-build-house-mobberley": {
+  "hash": "bdb31d93dc39d9bf",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/blog/kitchen-extension-hale": {
+  "hash": "9ea6b22422c088be",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/blog/loft-conversion-sale": {
+  "hash": "e2a1d6420e74c9b7",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/blog/house-extension-urmston": {
+  "hash": "8855baac3f9bba09",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/blog/house-renovation-knutsford": {
+  "hash": "37e66a7e7ecd2f6d",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/blog/kitchen-refurbishment-wilmslow": {
+  "hash": "7110f3a92cf9dae4",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/blog/house-extension-alderley-edge": {
+  "hash": "2bce87a4539a5260",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/blog/whole-house-refurbishment-bowdon": {
+  "hash": "8a71cffd6b870949",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/blog/office-fit-out-wilmslow": {
+  "hash": "580eb7fe3b4e6e81",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/blog/kitchen-refurbishment-altrincham": {
+  "hash": "f0af20240b551dcf",
+  "date": "2026-11-16"
+ },
+ "https://www.tatton-projects.co.uk/blog/office-construction-cost-per-square-metre": {
+  "hash": "ff350da885f3c129",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/blog/loft-conversion-altrincham": {
+  "hash": "371507121c4be38e",
+  "date": "2026-11-06"
+ },
+ "https://www.tatton-projects.co.uk/blog/do-i-need-an-architect-for-an-extension": {
+  "hash": "b62947d850eaac7a",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/blog/best-builders-altrincham": {
+  "hash": "9715fed163a49053",
+  "date": "2026-11-02"
+ },
+ "https://www.tatton-projects.co.uk/blog/best-extension-builders-manchester": {
+  "hash": "28a5f5984adb8f09",
+  "date": "2026-12-08"
+ },
+ "https://www.tatton-projects.co.uk/blog/best-office-fit-out-contractors-manchester": {
+  "hash": "3c15b863a071df3a",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/blog/best-new-build-home-builders-cheshire": {
+  "hash": "efeaa3c42ae9a189",
+  "date": "2026-10-29"
+ },
+ "https://www.tatton-projects.co.uk/blog/house-extension-cost-altrincham-cheshire": {
+  "hash": "35842e67edfbe5e6",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/blog/do-i-need-planning-permission-for-an-extension-altrincham": {
+  "hash": "6d6f24fd58655f71",
+  "date": "2026-10-17"
+ },
+ "https://www.tatton-projects.co.uk/blog/cost-to-build-a-house-cheshire": {
+  "hash": "697f1c538c69dffa",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/blog/questions-to-ask-a-builder-before-you-sign": {
+  "hash": "dded75b3d0e973b2",
+  "date": "2026-10-17"
+ },
+ "https://www.tatton-projects.co.uk/blog/kitchen-extension-cost-manchester": {
+  "hash": "c95786179d92e64b",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/blog/single-or-two-storey-extension": {
+  "hash": "eba8c4a4f19cb783",
+  "date": "2026-10-17"
+ },
+ "https://www.tatton-projects.co.uk/blog/glazed-roof-or-rooflights-kitchen-extension": {
+  "hash": "5421ec2656b4aa0f",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/blog/bifold-sliding-or-steel-framed-doors": {
+  "hash": "2261b2d78d9cb648",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/blog/living-at-home-during-an-extension": {
+  "hash": "c50082e6857473b2",
+  "date": "2026-10-17"
+ },
+ "https://www.tatton-projects.co.uk/blog/extending-a-1930s-house": {
+  "hash": "33ffb97a77758429",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/blog/whole-house-refurbishment-cost-cheshire": {
+  "hash": "25cace956c44d72f",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/blog/flat-roof-options-for-extensions": {
+  "hash": "6bc7b62d7dd7edd2",
+  "date": "2026-10-17"
+ },
+ "https://www.tatton-projects.co.uk/blog/underfloor-heating-in-an-extension": {
+  "hash": "b4def74778a8c043",
+  "date": "2026-10-17"
+ },
+ "https://www.tatton-projects.co.uk/blog/staircases-and-joinery-in-a-remodel": {
+  "hash": "067edac4f6d4430f",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/blog/removing-a-load-bearing-wall": {
+  "hash": "aa0ba4d96abf4782",
+  "date": "2026-10-17"
+ },
+ "https://www.tatton-projects.co.uk/blog/building-control-inspections-extension": {
+  "hash": "4f7e1c731a632c04",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/blog/party-wall-act-explained": {
+  "hash": "3a4886ce80d66b2f",
+  "date": "2026-10-17"
+ },
+ "https://www.tatton-projects.co.uk/blog/build-over-agreement-explained": {
+  "hash": "e2077b7e26c279ba",
+  "date": "2026-10-17"
+ },
+ "https://www.tatton-projects.co.uk/blog/provisional-sums-explained": {
+  "hash": "4f3c18b26603c07e",
+  "date": "2026-10-17"
+ },
+ "https://www.tatton-projects.co.uk/blog/how-to-compare-builders-quotes": {
+  "hash": "fda5b131ffd8ffff",
+  "date": "2026-10-17"
+ },
+ "https://www.tatton-projects.co.uk/blog/snagging-an-extension": {
+  "hash": "a2bc72982495b531",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/blog/writing-a-brief-for-your-architect": {
+  "hash": "34b4ecee241f594f",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/blog/cdm-regulations-for-homeowners": {
+  "hash": "668543e87766fe6f",
+  "date": "2026-10-17"
+ },
+ "https://www.tatton-projects.co.uk/blog/basement-conversion-hale-bowdon": {
+  "hash": "db2cc552d35f5d74",
+  "date": "2026-10-17"
+ },
+ "https://www.tatton-projects.co.uk/blog/self-build-custom-build-or-design-and-build": {
+  "hash": "ca756d9b414ee508",
+  "date": "2026-10-17"
+ },
+ "https://www.tatton-projects.co.uk/blog/buying-a-building-plot-cheshire": {
+  "hash": "f1f8ba731c28738f",
+  "date": "2026-10-17"
+ },
+ "https://www.tatton-projects.co.uk/blog/structural-warranty-new-build": {
+  "hash": "e929e09a12460071",
+  "date": "2026-10-17"
+ },
+ "https://www.tatton-projects.co.uk/blog/heat-pumps-and-mvhr-new-build": {
+  "hash": "37028589c10eb19a",
+  "date": "2026-10-17"
+ },
+ "https://www.tatton-projects.co.uk/blog/choosing-materials-cheshire-new-build": {
+  "hash": "13654ba0553bcc31",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/blog/new-build-construction-stages": {
+  "hash": "678769d231f5872c",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/blog/residual-land-value-explained": {
+  "hash": "ebed8f208911c806",
+  "date": "2026-10-17"
+ },
+ "https://www.tatton-projects.co.uk/blog/joint-ventures-for-landowners": {
+  "hash": "d57b817f6923a754",
+  "date": "2026-10-17"
+ },
+ "https://www.tatton-projects.co.uk/blog/replacement-dwellings-cheshire": {
+  "hash": "f3c91931119506dd",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/blog/pre-construction-services-explained": {
+  "hash": "4c12e5c60c9109ad",
+  "date": "2026-10-17"
+ },
+ "https://www.tatton-projects.co.uk/blog/cat-a-plus-fit-out-explained": {
+  "hash": "7024574f669cae5c",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/blog/licence-to-alter-office-fit-out": {
+  "hash": "952cf8914100c3c0",
+  "date": "2026-10-17"
+ },
+ "https://www.tatton-projects.co.uk/blog/dilapidations-and-fit-out": {
+  "hash": "a96ed07afb0ea77c",
+  "date": "2026-10-17"
+ },
+ "https://www.tatton-projects.co.uk/blog/office-m-and-e-explained": {
+  "hash": "bf5d1868ed2a903f",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/blog/office-acoustics-booths-and-pods": {
+  "hash": "0b62cd8cd654b186",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/blog/design-and-build-or-traditional-fit-out": {
+  "hash": "41a2943a61b02af7",
+  "date": "2026-10-17"
+ },
+ "https://www.tatton-projects.co.uk/blog/how-an-office-fit-out-runs": {
+  "hash": "15e2a01d4389db60",
+  "date": "2026-10-17"
+ },
+ "https://www.tatton-projects.co.uk/blog/sentric-music-cat-b-fit-out-liverpool": {
+  "hash": "c574d3098a352e84",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/blog/whats-not-in-a-fit-out-price": {
+  "hash": "9448747f4d073eb4",
+  "date": "2026-10-17"
+ },
+ "https://www.tatton-projects.co.uk/blog/refurbishing-an-office-to-let": {
+  "hash": "0888549542dbf5db",
+  "date": "2026-10-17"
+ },
+ "https://www.tatton-projects.co.uk/blog/healthcare-fit-out-occupied-buildings": {
+  "hash": "4a76d2f85de9eba9",
+  "date": "2026-10-17"
+ },
+ "https://www.tatton-projects.co.uk/blog/hotel-refurbishment-while-trading": {
+  "hash": "307062e7f9e4a95c",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/blog/bar-and-restaurant-fit-out": {
+  "hash": "5d05281f47ecaa19",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/blog/shopfitting-from-strip-out-to-trading": {
+  "hash": "427ae6a2d0801d37",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/blog/fitting-out-a-shopping-centre-unit": {
+  "hash": "471994ab715edd02",
+  "date": "2026-10-17"
+ },
+ "https://www.tatton-projects.co.uk/blog/building-a-self-storage-facility": {
+  "hash": "ed8870ed48c53e00",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/blog/office-to-residential-class-ma": {
+  "hash": "8a71ea9a33103cfe",
+  "date": "2026-10-17"
+ },
+ "https://www.tatton-projects.co.uk/blog/stockport-office-fit-out-case-study": {
+  "hash": "04eb808bf06f6ccd",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/blog/fire-safety-in-office-fit-outs": {
+  "hash": "6df0aa901684ee22",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/blog/choosing-a-commercial-refurbishment-contractor": {
+  "hash": "5744407d251ab26e",
+  "date": "2026-12-10"
+ },
+ "https://www.tatton-projects.co.uk/blog/office-fit-out-cost-per-square-foot-manchester": {
+  "hash": "1bbab7cf2b7f98c6",
+  "date": "2026-12-08"
+ },
+ "https://www.tatton-projects.co.uk/blog/mees-epc-changes-what-landlords-need-to-do": {
+  "hash": "496051fa7fec13de",
+  "date": "2026-06-20"
+ },
+ "https://www.tatton-projects.co.uk/blog/building-around-a-business-that-cannot-close": {
+  "hash": "ac3dfccebde5b991",
+  "date": "2026-12-10"
+ }
+}
