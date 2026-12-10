@@ -487,8 +487,8 @@ function workIndex(all) {
     </a>`).join('\n');
 
   return head({
-    title: 'Selected Work | Fit-Out & New Build Projects | Tatton Projects',
-    desc: 'Completed projects across Manchester and Cheshire — £2M Cat B office fit-out, new build homes, live-building refurbishment and retail shopfits.',
+    title: "Our Projects: Fit-Outs, Extensions & New Builds | Tatton Projects",
+    desc: "Completed projects with photos: a £400K Knutsford new build, £120K and £160K Didsbury extensions, a Hale basement and office fit-outs. 0161 706 2907.",
     canonical: `${SITE}/work`,
     image: `${SITE}/images/sentric-01-lounge.jpg`,
     depth: 0,
