@@ -413,11 +413,19 @@ Send us the address, the lease plan and what the office needs to do. We'll check
     summary: "Building or replacing a house in Mobberley: the conservation area, the emerging neighbourhood plan, demolition consent, trees, our published new build rates and our nearby Knutsford build.",
     metaDescription: "Building a new home in Mobberley: the conservation area, Cheshire East policy, the neighbourhood plan, trees, and 2026 build costs from £2,000/sq m.",
     date: "2026-11-16",
+    updated: "2026-12-11",
     author: "Dave Groom",
     category: "New build",
     readTime: "5 min",
     image: "images/knutsford-05-complete.jpg",
     featured: false,
+    faqTitle: "New homes in Mobberley: questions",
+    faqs: [
+      ["Can I build a new home in Mobberley?", "Often, but check four things first: whether the plot is in the Mobberley conservation area, what Cheshire East's planning policies and policies map say about the site, how the emerging Mobberley neighbourhood plan treats it, and which trees are protected."],
+      ["Is Mobberley in a conservation area?", "Part of it. Cheshire East has a Mobberley conservation area with its own appraisal. Inside it, the design, the materials and the effect on the street carry more weight, demolition generally needs permission, and you must give six weeks' notice before work on unprotected trees."],
+      ["What is the Mobberley neighbourhood plan?", "Mobberley Parish Council is preparing one. Cheshire East designated the neighbourhood area on 8 November 2021, and the draft plan went out for pre-submission consultation from March to May 2024. Once made, it forms part of the planning policy for the parish."],
+      ["What does a new house in Mobberley cost to build?", "On our 2026 rates per square metre of finished floor, excluding VAT, land, fees, demolition and abnormals: £2,000 to £2,600 at a good standard, £2,600 to £3,800 at high specification, and £3,800 to £5,500 and upwards for exceptional finishes."]
+    ],
     body: `Before building a new house in Mobberley, check four things: whether the plot is in the Mobberley conservation area, what Cheshire East's planning policies say about the site, how the emerging Mobberley neighbourhood plan treats it, and which trees are protected. On our 2026 rates, a well-built new house costs £2,000 to £2,600 per square metre.
 
 This guide is for both kinds of project: replacing an existing house on a good plot, or building a single home on land a family already owns. Both need full planning permission from Cheshire East.
@@ -2338,12 +2346,22 @@ The full set of ranges is on our [cost guide](https://www.tatton-projects.co.uk/
     summary: "EPDM, GRP, single-ply and zinc compared for extension roofs: how each is laid, where it suits, and the details that matter more than the material.",
     metaDescription: "Flat roof extension options compared: EPDM, GRP, single-ply and zinc, how each is laid, where each suits, and the details that matter more than material.",
     date: "2026-10-17",
+    updated: "2026-12-11",
     author: "Dave Groom",
     category: "Design",
     readTime: "5 min",
     image: "images/didsbury-08-rear-complete.jpg",
     featured: false,
-    body: `The roof covering on a flat-roofed extension rarely gets much thought at the design stage. It usually appears on the drawings as one line of text, and then it's the thing you're relying on every time it rains.
+    faqTitle: "Flat roof extension questions",
+    faqs: [
+      ["What is the best flat roof for an extension?", "It depends on the roof. A simple rectangle nobody looks down on suits EPDM or single-ply, an awkward shape with lots of penetrations suits GRP or another liquid-applied system, and a roof you can see from the bedrooms may justify zinc or a coloured membrane."],
+      ["Is a flat roof single storey extension actually flat?", "No. A flat roof is built with a fall, from tapered timbers or tapered insulation, so rainwater runs to a gutter or outlet. Minimum falls are set by the British Standard and the membrane manufacturers, and a good design allows extra for settlement and tolerances."],
+      ["Warm roof or cold roof for an extension?", "A warm roof is the usual choice for a new extension: insulation on top of the deck, a vapour control layer below it and the waterproofing on top, so the timber stays on the warm side. A cold roof relies on ventilation and carries a higher condensation risk."],
+      ["Where do flat roof extensions leak?", "At the details rather than the middle: around rooflights, where the roof meets the house, and at edges, gutters and outlets. Rooflights need a proper upstand, the junction with the house needs a flashing and often a cavity tray, and outlets need an overflow."]
+    ],
+    body: `The best flat roof for a single storey extension depends on the shape and who looks down on it: EPDM or single-ply for a simple rectangle, GRP for awkward shapes with lots of penetrations, and zinc where it is seen from upstairs. Every flat roof needs a fall, and leaks start at the edges, not the middle.
+
+The roof covering on a flat-roofed extension rarely gets much thought at the design stage. It usually appears on the drawings as one line of text, and then it's the thing you're relying on every time it rains.
 
 Four coverings come up a lot on domestic extensions: EPDM, GRP, single-ply and zinc. The choice between them matters, but the build-up underneath and the details at the edges matter more.
 
