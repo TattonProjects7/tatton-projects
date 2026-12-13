@@ -40,7 +40,7 @@ const SERVICES = [
       "Recent commercial work includes a circa £175,000 Cat B fit-out of a public service centre in Stockport with ninety-plus staffed positions that never closed for a day, a circa £125,000 high-specification office in Stockport with a frameless glass boardroom and double-height stair, a £110,000 Cat B fit-out for Sentric Music in Liverpool, and the walkways, communal toilets, showers and bike store of an occupied office building.",
       "Manchester's office fit-out market splits by job size. National specialists take the £1m-plus headquarters; regional design-and-build firms take a floor or two. We work mostly in the £50,000 to £500,000 band, a floor, a suite or a refurbishment of an occupied office, and the person who prices the job runs it on site. We work across Manchester, Trafford, Salford, Stockport and Altrincham, and take selected fit-outs UK-wide."
     ],
-    introLinks: [["Cat A & Cat B fit-out", "/cat-a-cat-b-fit-out"], ["Commercial refurbishment, Manchester", "/commercial-refurbishment-manchester"], ["Office fit out cost, Manchester", "/blog/office-fit-out-cost-per-square-foot-manchester"], ["Best office fit out companies in Manchester", "/blog/best-office-fit-out-contractors-manchester"], ["Office fit-out, Stockport", "/office-fit-out-stockport"], ["Office fit-out, Altrincham", "/office-fit-out-altrincham"]],
+    introLinks: [["Cat A & Cat B fit-out", "/cat-a-cat-b-fit-out"], ["Commercial refurbishment, Manchester", "/commercial-refurbishment-manchester"], ["Office fit out cost, Manchester", "/blog/office-fit-out-cost-per-square-foot-manchester"], ["Best office fit out companies in Manchester", "/blog/best-office-fit-out-contractors-manchester"], ["Office fit-out, Stockport", "/office-fit-out-stockport"], ["Office fit-out, Altrincham", "/office-fit-out-altrincham"], ["Design and build vs traditional", "/blog/design-and-build-or-traditional-fit-out"]],
     factsTitle: "2026 guide prices",
     facts: [["Cat A refresh", "£45–£70 / sq ft"], ["Cat B — standard", "£70–£110 / sq ft"], ["Cat B — high spec", "£110–£180+ / sq ft"], ["Occupied building", "+10–25%"]],
     factsNote: "All-in, excluding VAT and loose furniture. Manchester and the North West.",
@@ -230,7 +230,7 @@ const SERVICES = [
       "Our approach combines practical construction delivery with programme, procurement and commercial management. We work with clients, architects, engineers, Building Control and specialist subcontractors to turn an agreed scope into a controlled construction project.",
       "Our Knutsford new build — an empty plot to a finished family home in brick and flint under a slate roof — came in at circa £400,000 for the build."
     ],
-    introLinks: [["Replacement dwellings explained", "/blog/replacement-dwellings-cheshire"], ["Cost to build a house in Cheshire", "/blog/cost-to-build-a-house-cheshire"], ["Self-build, custom build or design and build", "/blog/self-build-custom-build-or-design-and-build"], ["Builders in Knutsford", "/builders-knutsford"], ["Home builders, Altrincham", "/home-builders-altrincham"], ["New homes in Mobberley", "/blog/new-build-house-mobberley"]],
+    introLinks: [["Replacement dwellings explained", "/blog/replacement-dwellings-cheshire"], ["Cost to build a house in Cheshire", "/blog/cost-to-build-a-house-cheshire"], ["Self-build, custom build or design and build", "/blog/self-build-custom-build-or-design-and-build"], ["Builders in Knutsford", "/builders-knutsford"], ["Home builders, Altrincham", "/home-builders-altrincham"], ["New homes in Mobberley", "/blog/new-build-house-mobberley"], ["Joint ventures for landowners", "/blog/joint-ventures-for-landowners"]],
     factsTitle: "2026 guide prices",
     facts: [["Good standard", "£2,000–£2,600 / sq m"], ["High specification", "£2,600–£3,800 / sq m"], ["Exceptional", "£3,800–£5,500+ / sq m"], ["Basement", "£3,000–£5,000 / sq m"]],
     factsNote: "Finished floor area, excluding VAT, land, professional fees and abnormals. Cheshire and Greater Manchester.",
@@ -288,6 +288,7 @@ const SERVICES = [
       "Tatton Projects is owner-managed: the person who priced the job is the person managing it on site. We work with landowners, architects, engineers, Building Control and specialist subcontractors to turn an agreed scheme into a controlled construction project.",
       "Send us a location and a title plan and you'll get a residual land value and a build cost, free, in five working days. If the numbers don't work we'll tell you that too — it's cheaper than finding out after you've bought it."
     ],
+    introLinks: [["Residual land value explained", "/blog/residual-land-value-explained"], ["Joint ventures for landowners", "/blog/joint-ventures-for-landowners"]],
     factsTitle: "At a glance",
     facts: [["Plots", "2 – 30"], ["Status", "With or without consent"], ["Geography", "Gtr Manchester & Cheshire"], ["Appraisal turnaround", "5 working days"]],
     factsNote: "",
@@ -463,7 +464,7 @@ const SERVICES = [
       "Cat A is the landlord's base build: raised floors, suspended ceilings, basic services, fire detection and finished surfaces that leave a floor clean, lettable and ready for a tenant. Cat B is the tenant's fit-out: the layout, partitions, meeting rooms, kitchens, joinery, branding, lighting and workplace design that turn that empty floor into somewhere a team actually works.",
       "We deliver both, and the shell-to-handover work in between, coordinating landlord, tenant, designer and building control so the two stages meet cleanly instead of clashing on site."
     ],
-    introLinks: [["Cat A+ fit out explained", "/blog/cat-a-plus-fit-out-explained"], ["Office fit-out, Manchester", "/office-fit-out-manchester"], ["Office fit out cost, Manchester", "/blog/office-fit-out-cost-per-square-foot-manchester"], ["Licence to alter", "/blog/licence-to-alter-office-fit-out"]],
+    introLinks: [["Cat A+ fit out explained", "/blog/cat-a-plus-fit-out-explained"], ["Office fit-out, Manchester", "/office-fit-out-manchester"], ["Office fit out cost, Manchester", "/blog/office-fit-out-cost-per-square-foot-manchester"], ["Licence to alter", "/blog/licence-to-alter-office-fit-out"], ["Design and build vs traditional", "/blog/design-and-build-or-traditional-fit-out"]],
     factsTitle: "Guide rates",
     facts: [["Cat A refresh", "£45–£70 / sq ft"], ["Standard Cat B", "£70–£110 / sq ft"], ["High-spec Cat B", "£110–£180 / sq ft"], ["Coverage", "UK-wide, selected"]],
     factsNote: "2026 guide rates, excluding VAT and professional fees. A measured cost plan replaces the range.",
@@ -525,7 +526,7 @@ const SERVICES = [
       "We deliver commercial fit-out and refurbishment across the UK: Cat A and Cat B offices, care homes and healthcare, hotels and restaurants, retail units and public-facing service buildings. The common thread is programme, procurement and commercial control, the same discipline whatever the sector.",
       "Much of it is done in occupied buildings: hotels that kept selling rooms, care homes with residents in their beds, service centres with the public coming through the doors. Phased handbacks, dust and route separation and out-of-hours working are routine."
     ],
-    introLinks: [["Office fit-out, Manchester", "/office-fit-out-manchester"], ["Commercial refurbishment, Manchester", "/commercial-refurbishment-manchester"], ["Fit-out contractors, Cheshire", "/fit-out-contractors-cheshire"], ["Care home fit-out", "/healthcare-fit-out"], ["Hospitality fit-out", "/hospitality-fit-out"]],
+    introLinks: [["Office fit-out, Manchester", "/office-fit-out-manchester"], ["Commercial refurbishment, Manchester", "/commercial-refurbishment-manchester"], ["Fit-out contractors, Cheshire", "/fit-out-contractors-cheshire"], ["Care home fit-out", "/healthcare-fit-out"], ["Hospitality fit-out", "/hospitality-fit-out"], ["Design and build vs traditional", "/blog/design-and-build-or-traditional-fit-out"]],
     factsTitle: "At a glance",
     facts: [["Sectors", "Office, healthcare, hospitality, retail"], ["Occupied buildings", "Phased, out-of-hours"], ["Programme", "Fixed-date delivery"], ["Coverage", "UK-wide, selected"]],
     factsNote: "",
@@ -582,6 +583,7 @@ const SERVICES = [
       "Conversions turn a building that no longer earns into one that does: offices into apartments, redundant commercial space into homes, and mixed change-of-use schemes. Many now proceed under permitted development rights such as Class MA, which lets suitable commercial premises become residential without a full planning application, though prior approval and building regulations still apply.",
       "We handle the whole conversion: structural alterations, new floors and cores, services, fire compartmentation, acoustics, insulation and the finishes that make the space lettable or saleable."
     ],
+    introLinks: [["Residual land value explained", "/blog/residual-land-value-explained"], ["Joint ventures for landowners", "/blog/joint-ventures-for-landowners"]],
     factsTitle: "At a glance",
     facts: [["Office to residential", "Class MA & full planning"], ["Commercial change of use", "Retail, industrial, mixed"], ["Structure", "Alterations & new cores"], ["Coverage", "UK-wide, selected"]],
     factsNote: "Permitted development still needs prior approval and building regulations sign-off. We confirm the route at survey.",

@@ -1409,7 +1409,23 @@ Scope: Full front and back of house fit-out; Bar construction and back bar; Expo
 - [Brick, flint, render or slate: choosing materials for a Cheshire new build](https://www.tatton-projects.co.uk/blog/choosing-materials-cheshire-new-build): Choosing brick, flint, render, slate and oak for a new house in Cheshire: what planners look for, how each behaves on site, and why to order early.
 - [From empty plot to keys: the stages of building a house](https://www.tatton-projects.co.uk/blog/new-build-construction-stages): The stages of building a new house, from an empty plot to handover, using our Knutsford new build as the example: groundworks, frame, roof, fix, sign-off.
 - [What is your land worth? Residual land value explained](https://www.tatton-projects.co.uk/blog/residual-land-value-explained): How developers work out what land is worth: the residual method, a simple illustration, and why small changes in sale prices or costs swing it so much.
+  Q: What is residual land value?
+  A: What is left to pay for the land once the development costs and the developer's profit are taken off the gross development value, the price the finished homes would sell for. It is how developers work out what land is worth.
+  Q: How do you calculate residual land value?
+  A: Gross development value, minus development costs (build, fees, planning obligations and levies, warranty, connections, abnormals, finance, sales and legal costs, contingency), minus the developer's profit. The buyer's own purchase costs, such as stamp duty and legal fees, then reduce the price they can offer.
+  Q: Why does land value for residential development swing so much?
+  A: Because the land is the last line in the sum. In our illustration, a fall of less than 7 per cent in sale prices takes more than 40 per cent off the land value, and every £100,000 of extra cost comes straight off the land too.
+  Q: Why do offers for the same development land differ?
+  A: Each buyer assumes different sale prices, build costs, timescales and profit, and some have allowed for abnormals while others haven't looked yet. Ask what each offer assumes and what conditions it is subject to, such as planning, surveys or finance.
 - [Joint ventures for landowners: keeping the development upside](https://www.tatton-projects.co.uk/blog/joint-ventures-for-landowners): Property joint ventures for landowners: how a JV compares with selling land or building out yourself, who carries the risk, and what to agree in writing.
+  Q: What is a joint venture in property development?
+  A: An arrangement where a landowner contributes the land and a developer contributes the expertise to plan, build and sell the scheme, and the profit is shared. The landowner can earn more than the land value if the scheme goes well, and carries part of the risk if it does not.
+  Q: How does a residential land development joint venture agreement work?
+  A: The land goes in at an agreed value recorded at the start. The developer brings planning, design, building and sales, and sometimes funding. When the homes sell, the proceeds repay funding and costs, the land value is credited to the landowner as the agreement sets, and the rest of the profit is split.
+  Q: What should a land development joint venture agreement cover?
+  A: The land value and when you receive it, who funds what and who pays for overruns, how profit is defined and split, who decides what, what happens if planning is refused or the market falls, what security a lender takes, and how costs and sales are reported.
+  Q: Is a joint venture better than selling land?
+  A: Not always. A sale is simpler, the buyer takes the risk and you are paid at completion. A joint venture can return more, but you are paid later, often from sales at the end, and if there is development finance the lender will usually want security over the land.
 - [Replacement dwellings explained: knocking down and rebuilding a house](https://www.tatton-projects.co.uk/blog/replacement-dwellings-cheshire): A replacement dwelling explained: when to knock down and rebuild, how planners and the Green Belt size test treat it, VAT, and 2026 build costs.
   Q: What is a replacement dwelling?
   A: A new house built in place of an existing one that is demolished, usually on the same plot. It needs planning permission and is judged much like any new house: size, height, position on the plot, design and the effect on neighbours.
@@ -1438,6 +1454,14 @@ Scope: Full front and back of house fit-out; Bar construction and back bar; Expo
 - [Why mechanical and electrical is the biggest line in an office fit-out](https://www.tatton-projects.co.uk/blog/office-m-and-e-explained): On a typical Cat B, M&E is about 36 per cent of the cost. What it covers, why it's easy to under-price, and how to check the building's plant first.
 - [Acoustics in the modern office: booths, pods and meeting rooms](https://www.tatton-projects.co.uk/blog/office-acoustics-booths-and-pods): Why open-plan offices get noisy, what booths, pods and meeting rooms each solve, and the ceiling void problem that lets sound over a new partition.
 - [Design and build or traditional: choosing how to procure a fit-out](https://www.tatton-projects.co.uk/blog/design-and-build-or-traditional-fit-out): How traditional and design and build procurement work for a fit-out, who carries the design risk, and what each route does for cost certainty.
+  Q: What is design and build procurement?
+  A: You appoint one contractor to design and build the work. You set out what you need in a brief, often called the employer's requirements, and the contractor develops the design and delivers it for an agreed price, so one party is responsible for both design and construction.
+  Q: What is the difference between design and build and traditional procurement?
+  A: Under traditional procurement you appoint the designers directly, they design in full, and contractors price the same drawings; design errors generally land with the client. Under design and build one contractor designs and builds, giving an earlier price and start but less control over the detail.
+  Q: Which gives better cost certainty, design and build or traditional?
+  A: Neither on its own. Cost certainty comes from how complete the design is when the price is agreed and how often it changes afterwards. Changes cost money under every contract.
+  Q: What is novation in design and build?
+  A: A hybrid where the client's designer takes the scheme to a set stage and is then transferred to the contractor to finish it. Another hybrid is two-stage tendering, where a contractor joins early to help with cost and buildability before the final price is fixed.
 - [How an office fit-out runs, from survey to handover](https://www.tatton-projects.co.uk/blog/how-an-office-fit-out-runs): The stages of an office fit-out in the order they happen: survey, consents, strip-out, first and second fix, then commissioning and handover.
 - [Inside a Cat B fit-out in Liverpool: the Sentric Music project](https://www.tatton-projects.co.uk/blog/sentric-music-cat-b-fit-out-liverpool): A circa £110K Cat B fit-out in Liverpool: chain-and-globe lighting, acoustic booths, a boardroom with an operable wall and a lounge around a record wall.
 - [Furniture, AV and IT: what's not in your fit-out price](https://www.tatton-projects.co.uk/blog/whats-not-in-a-fit-out-price): Our fit-out rates exclude VAT and loose furniture. Here is what else to budget for separately: IT, AV, connectivity, moving, signage, fees and contingency.

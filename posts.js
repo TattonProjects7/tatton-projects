@@ -3619,12 +3619,22 @@ If you have a plot, send us the location and the title plan for a free site appr
     summary: "How developers work out what land is worth: the residual method, a simple illustration, and why small changes in sale prices or costs swing it so much.",
     metaDescription: "Residual land value: how developers work out what land is worth, backwards from the finished homes, with a worked example and why small changes swing it.",
     date: "2026-10-17",
+    updated: "2026-12-13",
     author: "Dave Groom",
     category: "Land",
     readTime: "4 min",
     image: "images/knutsford-04-scaffold.jpg",
     featured: false,
-    body: `Land doesn't have a price in the way a house does. There's no row of comparable sales on the next street for a paddock with permission for four houses. What a developer will pay for it is worked out backwards, starting from the finished homes, and the method has a name: residual land value.
+    faqTitle: "Residual land value questions",
+    faqs: [
+      ["What is residual land value?", "What is left to pay for the land once the development costs and the developer's profit are taken off the gross development value, the price the finished homes would sell for. It is how developers work out what land is worth."],
+      ["How do you calculate residual land value?", "Gross development value, minus development costs (build, fees, planning obligations and levies, warranty, connections, abnormals, finance, sales and legal costs, contingency), minus the developer's profit. The buyer's own purchase costs, such as stamp duty and legal fees, then reduce the price they can offer."],
+      ["Why does land value for residential development swing so much?", "Because the land is the last line in the sum. In our illustration, a fall of less than 7 per cent in sale prices takes more than 40 per cent off the land value, and every £100,000 of extra cost comes straight off the land too."],
+      ["Why do offers for the same development land differ?", "Each buyer assumes different sale prices, build costs, timescales and profit, and some have allowed for abnormals while others haven't looked yet. Ask what each offer assumes and what conditions it is subject to, such as planning, surveys or finance."]
+    ],
+    body: `Residual land value is what a developer can pay for land: the price the finished homes will sell for, minus every development cost and the developer's profit. Because the land is the last line in the sum, small changes in sale prices or build costs swing it hard. Below is the sum, an illustration and what it means for offers.
+
+Land doesn't have a price in the way a house does. There's no row of comparable sales on the next street for a paddock with permission for four houses. What a developer will pay for it is worked out backwards, starting from the finished homes, and the method has a name: residual land value.
 
 If you own land and you're thinking about selling it, developing it or entering a joint venture, this is the sum behind every offer you'll receive. Understanding it puts you in a much better position to judge them.
 
@@ -3686,12 +3696,22 @@ If you're weighing up whether to sell or keep a share of the development, our po
     summary: "Property joint ventures for landowners: how a JV compares with selling land or building out yourself, who carries the risk, and what to agree in writing.",
     metaDescription: "How a property joint venture works for a landowner: a JV vs selling land or building yourself, who carries the risk, and what to agree in writing first.",
     date: "2026-10-17",
+    updated: "2026-12-13",
     author: "Dave Groom",
     category: "Land",
     readTime: "4 min",
     image: "",
     featured: false,
-    body: `If you sell land with planning permission, you take the land value and the developer takes the development profit. For many landowners that's the right trade: a clean sale, money in the bank and no exposure to the build. Some would rather keep a share of the upside, and are prepared to carry some of the risk to get it.
+    faqTitle: "Property joint venture questions",
+    faqs: [
+      ["What is a joint venture in property development?", "An arrangement where a landowner contributes the land and a developer contributes the expertise to plan, build and sell the scheme, and the profit is shared. The landowner can earn more than the land value if the scheme goes well, and carries part of the risk if it does not."],
+      ["How does a residential land development joint venture agreement work?", "The land goes in at an agreed value recorded at the start. The developer brings planning, design, building and sales, and sometimes funding. When the homes sell, the proceeds repay funding and costs, the land value is credited to the landowner as the agreement sets, and the rest of the profit is split."],
+      ["What should a land development joint venture agreement cover?", "The land value and when you receive it, who funds what and who pays for overruns, how profit is defined and split, who decides what, what happens if planning is refused or the market falls, what security a lender takes, and how costs and sales are reported."],
+      ["Is a joint venture better than selling land?", "Not always. A sale is simpler, the buyer takes the risk and you are paid at completion. A joint venture can return more, but you are paid later, often from sales at the end, and if there is development finance the lender will usually want security over the land."]
+    ],
+    body: `A property joint venture lets a landowner keep a share of the development profit instead of selling the land outright: you put in the land, a developer plans, builds and sells the homes, and the profit is split as agreed. You can earn more than the land value, but you are paid later and carry part of the risk.
+
+If you sell land with planning permission, you take the land value and the developer takes the development profit. For many landowners that's the right trade: a clean sale, money in the bank and no exposure to the build. Some would rather keep a share of the upside, and are prepared to carry some of the risk to get it.
 
 Below I've set out how the main routes work in practice, from the point of view of a builder that buys land, enters joint ventures and builds out schemes. It isn't legal or tax advice. On a land deal you need both, from advisers who act for you alone, before you sign anything.
 
@@ -4223,12 +4243,22 @@ If you have a layout, send it to us with a note of which rooms need to be privat
     summary: "How traditional and design and build procurement work for a fit-out, who carries the design risk, and what each route does for cost certainty.",
     metaDescription: "Design and build vs traditional procurement for a fit-out: who carries the design risk, how each route works, and what each does for cost certainty.",
     date: "2026-10-17",
+    updated: "2026-12-13",
     author: "Dave Groom",
     category: "Fit-out",
     readTime: "3 min",
     image: "images/stockport-office-03-openplan.jpg",
     featured: false,
-    body: `Before anyone draws a meeting room, there is a decision that shapes the rest of the job: who is responsible for the design, and who carries the risk if it is wrong.
+    faqTitle: "Design and build procurement questions",
+    faqs: [
+      ["What is design and build procurement?", "You appoint one contractor to design and build the work. You set out what you need in a brief, often called the employer's requirements, and the contractor develops the design and delivers it for an agreed price, so one party is responsible for both design and construction."],
+      ["What is the difference between design and build and traditional procurement?", "Under traditional procurement you appoint the designers directly, they design in full, and contractors price the same drawings; design errors generally land with the client. Under design and build one contractor designs and builds, giving an earlier price and start but less control over the detail."],
+      ["Which gives better cost certainty, design and build or traditional?", "Neither on its own. Cost certainty comes from how complete the design is when the price is agreed and how often it changes afterwards. Changes cost money under every contract."],
+      ["What is novation in design and build?", "A hybrid where the client's designer takes the scheme to a set stage and is then transferred to the contractor to finish it. Another hybrid is two-stage tendering, where a contractor joins early to help with cost and buildability before the final price is fixed."]
+    ],
+    body: `Design and build procurement means one contractor designs and builds the fit-out for an agreed price; traditional means you appoint designers to design in full and contractors price their drawings. Design and build gives one point of responsibility and an earlier start; traditional gives design control and like-for-like prices. Neither guarantees cost certainty.
+
+Before anyone draws a meeting room, there is a decision that shapes the rest of the job: who is responsible for the design, and who carries the risk if it is wrong.
 
 That is what people mean by the procurement route. For office fit-out there are two main routes, traditional and design and build, plus some hybrids in between. Neither is better in every case. They suit different clients, buildings and timescales.
 
