@@ -913,6 +913,12 @@ A: Yes. Tatton Projects is an owner-managed construction company covering Sale a
 Q: Do you do loft conversions in Sale?
 A: Yes, usually as part of a wider plan for the house. Most of Sale's 1930s semis need a hip-to-gable with a rear dormer, and up to 50 cubic metres of extra roof space is normally permitted development, though not in the Ashton upon Mersey or Brogden Grove conservation areas. Our guide to loft conversions in Sale covers the detail.
 
+Q: Do I need a party wall agreement for an extension in Sale?
+A: Usually, if the house is semi-detached or terraced, as most of Sale's Edwardian and 1930s houses are. The Party Wall etc. Act 1996 applies to work on or near a shared wall or close to a neighbour's foundations, so notices go out early, before the programme depends on them.
+
+Q: How does an extension in Sale run with you?
+A: We look at the house and your drawings, work out the planning route with Trafford (permitted development, prior approval or a full application), give you a written cost plan, sort party wall notices and Building Control, then build with the person who priced it running the site.
+
 Q: Do you take on small jobs in Sale?
 A: We take on projects from around £100,000. For a single steel or a knock-through on its own, our sister company The Load Bearing Company is the right call.
 
@@ -1012,6 +1018,12 @@ A: Yes. Our Knutsford new build, brick and flint with a slate roof, went from an
 
 Q: What does it cost to build a house in Knutsford?
 A: As a 2026 guide, a new build at a good standard runs £2,000–£2,600 per square metre and a high-specification house £2,600–£3,800 per square metre, before land, VAT where it applies, fees and abnormals. Our cost guide shows a worked example.
+
+Q: Do I need planning permission for an extension in Knutsford?
+A: Often not for a single-storey rear extension within permitted development: up to 3 m on a semi or 4 m detached, or up to 6 m and 8 m through prior approval. In Knutsford's conservation areas the allowance is smaller, and dormers, cladding and front-facing changes need an application.
+
+Q: Is the land around Knutsford Green Belt?
+A: Much of the countryside around Knutsford, Wilmslow, Prestbury and Alderley Edge is Green Belt, where new houses are tightly restricted and a replacement house must not be materially larger than the one it replaces. Check the council's policies map before buying a plot.
 
 Q: Can you work from my architect's drawings?
 A: Yes. If you already have an architect and structural information, we can review the package, develop the construction scope and price the works.
@@ -1495,6 +1507,14 @@ Scope: Full front and back of house fit-out; Bar construction and back bar; Expo
 - [Office to residential: what Class MA permitted development allows](https://www.tatton-projects.co.uk/blog/office-to-residential-class-ma): What Class MA permitted development allows for turning offices into homes, why prior approval and building regulations still apply, and what to check.
 - [A glass boardroom, oak floors and a red stair: a Stockport office fit-out](https://www.tatton-projects.co.uk/blog/stockport-office-fit-out-case-study): A circa £125K Stockport office fit-out: a frameless glass boardroom, wide-board oak, recessed linear lighting and a double-height stair with a red wall.
 - [Office fire compartmentation in a fit-out: fire stopping, fire doors and sign-off](https://www.tatton-projects.co.uk/blog/fire-safety-in-office-fit-outs): Office fire compartmentation and fire stopping in a fit-out: compartments, penetrations, fire doors, alarms, escape routes and the paperwork at sign-off.
+  Q: What is office fire compartmentation?
+  A: Dividing a building into fire-resisting compartments, with walls, floors and doors that hold back fire and smoke for a set time so people can escape. In a multi-let office, the floors between tenancies, the stair cores and the service risers are commonly compartment lines.
+  Q: What is fire stopping in an office fit-out?
+  A: Sealing the gaps and penetrations where cables, pipes and ducts pass through fire-resisting walls and floors, using a product tested for that wall and that service, installed to the manufacturer's tested detail, photographed, logged in a register and inspected before the ceiling closes.
+  Q: Does a fit-out need fire dampers and cavity barriers?
+  A: Often. Where ductwork crosses a compartment line it usually needs a fire damper, and ceiling voids and raised floors can need cavity barriers so fire and smoke can't spread unseen through hidden spaces. The fire strategy and building control set the requirement.
+  Q: What fire safety paperwork should I get at the end of a fit-out?
+  A: The building control completion or final certificate, fire alarm and emergency lighting commissioning certificates, the electrical installation certificate, the fire stopping register with photographs, fire door certification, and as-built drawings showing compartment lines and fire doors.
 - [Choosing a contractor for a commercial refurbishment](https://www.tatton-projects.co.uk/blog/choosing-a-commercial-refurbishment-contractor): What to check before you appoint a commercial refurbishment contractor: accreditations such as Constructionline, insurance, references and who runs it.
 - [What an office fit-out actually costs per square foot in Manchester](https://www.tatton-projects.co.uk/blog/office-fit-out-cost-per-square-foot-manchester): What an office fit-out costs in Manchester in 2026: Cat A £45–£70/sq ft, Cat B £70–£180+, plus 10–25% in an occupied building, and what moves it.
   Q: How much does an office fit out cost in Manchester?

@@ -5082,12 +5082,19 @@ If you have a floor in mind, send us the plan and a sense of what you want the s
     summary: "Office fire compartmentation and fire stopping in a fit-out: compartments, penetrations, fire doors, alarms, escape routes and the paperwork at sign-off.",
     metaDescription: "Office fire compartmentation in a fit-out: fire-resisting compartments, fire stopping round every penetration, fire doors and the paperwork at sign-off.",
     date: "2026-10-17",
-    updated: "2026-12-10",
+    updated: "2026-12-15",
     author: "Dave Groom",
     category: "Regulations",
     readTime: "5 min",
     image: "images/stockport-01-floor.jpg",
     featured: false,
+    faqTitle: "Office fire compartmentation questions",
+    faqs: [
+      ["What is office fire compartmentation?", "Dividing a building into fire-resisting compartments, with walls, floors and doors that hold back fire and smoke for a set time so people can escape. In a multi-let office, the floors between tenancies, the stair cores and the service risers are commonly compartment lines."],
+      ["What is fire stopping in an office fit-out?", "Sealing the gaps and penetrations where cables, pipes and ducts pass through fire-resisting walls and floors, using a product tested for that wall and that service, installed to the manufacturer's tested detail, photographed, logged in a register and inspected before the ceiling closes."],
+      ["Does a fit-out need fire dampers and cavity barriers?", "Often. Where ductwork crosses a compartment line it usually needs a fire damper, and ceiling voids and raised floors can need cavity barriers so fire and smoke can't spread unseen through hidden spaces. The fire strategy and building control set the requirement."],
+      ["What fire safety paperwork should I get at the end of a fit-out?", "The building control completion or final certificate, fire alarm and emergency lighting commissioning certificates, the electrical installation certificate, the fire stopping register with photographs, fire door certification, and as-built drawings showing compartment lines and fire doors."]
+    ],
     body: `Office fire compartmentation divides a building into fire-resisting compartments, with walls, floors and doors that hold back fire and smoke for a set time so people can escape. A fit-out must not breach them: every cable, pipe or duct passing through a compartment wall or floor needs fire stopping, and fire doors must close and seal.
 
 Fit-outs change a building's fire safety whether anyone intends them to or not. New walls change escape routes, new cables and ducts pass through fire-resisting construction, and new rooms need covering by the alarm. Most of it ends up hidden above a ceiling or under a floor, which is exactly why it needs care.
@@ -5136,6 +5143,7 @@ Whoever is responsible for fire safety in the building needs to know about the w
 
 
 Which fit-out work needs approval, and why offices must use a full plans application, is in [does an office fit-out need Building Regulations approval?](https://www.tatton-projects.co.uk/blog/office-fit-out-building-regulations)
+
 ## Sign-off: what you should be handed
 
 At the end you should receive the building control completion certificate, or a final certificate if a registered building control approver was used; commissioning certificates for the fire alarm and emergency lighting; the electrical installation certificate; the fire stopping register with photographs; fire door certification; and as-built drawings showing compartment lines and fire doors. Building regulations also require fire safety information about the work to be passed to the person responsible for the building.
