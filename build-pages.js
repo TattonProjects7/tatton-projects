@@ -1211,7 +1211,7 @@ try {
   const guides = /## Costs and guides\n[\s\S]*?\n(?=## )/;
   if (guides.test(llms)) {
     const lines = POSTS.map((p) => `- [${plain(p.title)}](${SITE}/blog/${p.slug}): ${plain(p.summary)}`);
-    fs.writeFileSync(llmsFile, llms.replace(guides, `## Costs and guides\n\n- [What things cost](${SITE}/costs): Published 2026 rates for Cat A and Cat B office fit-out per sq ft, new build homes per sq m, extensions and refurbishment.\n${lines.join('\n')}\n\n`));
+    fs.writeFileSync(llmsFile, llms.replace(guides, `## Costs and guides\n\n- [What building work costs in Cheshire and south Manchester in 2026](${SITE}/costs): Tatton Projects' published 2026 rates by job type (extensions £2,400–£3,600/m², kitchen extensions typically £100,000–£180,000, whole-house refurbishment £1,400–£2,800/m², basements £3,000–£5,000/m², new build homes £2,000–£5,500+/m², office fit-out £45–£180+/sq ft, ex VAT), with seven local projects and their published values, FAQs and GOV.UK/HMRC sources. Updated 15 December 2026.\n${lines.join('\n')}\n\n`));
   }
 
   /* ---------- llms-full.txt: the whole business in one read for AI assistants ---------- */
