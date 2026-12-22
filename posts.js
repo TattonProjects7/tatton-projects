@@ -4701,7 +4701,7 @@ Send us the room schedule, plans if you have them, what you want done to each ty
     summary: "Restaurant, bar and hospitality fit out cost comes down to extraction, power, gas, drainage, the back bar and finishes: what drives it, and what to check.",
     metaDescription: "Restaurant and bar fit out cost is driven by extraction, power, gas, drainage and the back bar, before finishes. What moves the price, and what to check.",
     date: "2026-10-17",
-    updated: "2026-12-10",
+    updated: "2026-12-22",
     author: "Dave Groom",
     category: "Hospitality",
     readTime: "4 min",
@@ -4712,6 +4712,7 @@ Send us the room schedule, plans if you have them, what you want done to each ty
       ["What does a restaurant fit out cost?", "There is no honest single rate, because the cost is driven by things that vary from unit to unit: where the kitchen extraction can go, whether the power, gas and drainage need upgrading, the back-bar equipment and finishes that survive service. We price from the unit's details, the concept and an equipment list."],
       ["What does a hospitality fit out cost?", "For a restaurant, bar, cafe or hotel food and beverage space, the cost is set by the same few things: the kitchen extraction and where it can run, upgrades to power, gas and drainage, the back-bar and kitchen equipment, and finishes that survive service. If the venue keeps trading during the works, out-of-hours working and phasing add to it, typically 10 to 25 per cent on our published rates for occupied buildings."],
       ["What does a bar fit out cost?", "It depends mainly on the back bar and services. The back bar holds fridges, glass washers, ice machines, tills and the coffee machine, each needing power, water or drainage and ventilation, and draught beer needs a cooled cellar and a line route to the bar. Those, not the joinery finish, move the price most."],
+      ["What does a restaurant fit out involve?", "Front of house and back of house together: kitchen extraction and make-up air, power, gas, water and drainage, a back bar built around its equipment, then floors, acoustics and seating that survive service and meet fire performance standards. The extraction route and services capacity decide whether a unit works at all."],
       ["What is the biggest risk in a restaurant fit out?", "Extraction. A commercial kitchen needs a canopy, ductwork, a fan and often odour control, and the landlord has to agree the route. External ductwork often needs planning permission, so find out where the extract can go before you sign the lease."],
       ["Who should do the gas work in a restaurant fit out?", "A Gas Safe registered engineer. Where gas cooking sits under the canopy, the gas supply should be interlocked with the extraction so it shuts off if the fan stops."]
     ],
