@@ -1326,9 +1326,9 @@ If the loft is part of a bigger plan for the house, [house renovations in Altrin
   {
     slug: "do-i-need-an-architect-for-an-extension",
     title: "Do I need an architect for an extension? What drawings you actually need, and who can do them",
-    seoTitle: "Do I Need an Architect for an Extension?",
+    seoTitle: "Do I Need an Architect for an Extension? (UK Guide)",
     summary: "No law says you need an architect for an extension. You do need planning and Building Regulations drawings and structural calcs. Who should draw yours.",
-    metaDescription: "No law says you need an architect for an extension, but you do need planning and Building Regs drawings and structural calcs. Who should draw yours.",
+    metaDescription: "No law says you need an architect for an extension. Which drawings planning and Building Regs need, when an architect is worth it, and the alternatives.",
     date: "2026-11-03",
     updated: "2026-12-08",
     author: "Dave Groom",
@@ -4697,9 +4697,9 @@ Send us the room schedule, plans if you have them, what you want done to each ty
   {
     slug: "bar-and-restaurant-fit-out",
     title: "Restaurant and bar fit-out cost: what drives the price and the programme",
-    seoTitle: "Restaurant & Bar Fit Out Cost: What Drives It",
+    seoTitle: "Restaurant Fit Out: Cost, Extraction and Programme",
     summary: "Restaurant, bar and hospitality fit out cost comes down to extraction, power, gas, drainage, the back bar and finishes: what drives it, and what to check.",
-    metaDescription: "Restaurant and bar fit out cost is driven by extraction, power, gas, drainage and the back bar, before finishes. What moves the price, and what to check.",
+    metaDescription: "Restaurant and bar fit out: extraction, power, gas, drainage and the back bar drive cost and programme, and what to check before signing a lease.",
     date: "2026-10-17",
     updated: "2026-12-22",
     author: "Dave Groom",
